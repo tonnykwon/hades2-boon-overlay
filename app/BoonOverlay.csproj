@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Target .NET Framework 4.8 so the overlay can ship as a single Windows executable. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <PlatformTarget>x64</PlatformTarget>
+    <AssemblyName>BoonOverlay</AssemblyName>
+    <RootNamespace>BoonOverlay</RootNamespace>
+    <Version>0.7.2</Version>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <DebugType>none</DebugType>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <AutoGenerateBindingRedirects>false</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Windows.SDK.Contracts" Version="10.0.19041.2" />
+    <Reference Include="System.Web.Extensions" />
+    <EmbeddedResource Include="Data\Common.json" LogicalName="Data.Common.json" />
+    <EmbeddedResource Include="Data\Builds\*.json" LogicalName="Data.Builds.%(Filename)%(Extension)" />
+    <EmbeddedResource Include="Locales\*.json" LogicalName="Locales.%(Filename)%(Extension)" WithCulture="false" />
+  </ItemGroup>
+</Project>

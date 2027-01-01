@@ -1,0 +1,158 @@
+{
+ "id": "Axe",
+ "name": "@build.Axe.name",
+ "weapon": "WeaponAxe",
+ "aspects": [
+  "DummyWeaponAxe",
+  "AxeRecoveryAspect"
+ ],
+ "slots": {
+  "Melee": {
+   "name": "@build.Axe.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Melee.picks.HeraWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.Axe.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "HestiaSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Secondary.picks.HestiaSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "HephaestusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.Axe.slots.Ranged.name",
+   "weight": 3,
+   "picks": {
+    "DemeterCastBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "HestiaCastBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Ranged.picks.HestiaCastBoon.why"
+    },
+    "AresCastBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Ranged.picks.AresCastBoon.why"
+    },
+    "HephaestusCastBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Ranged.picks.HephaestusCastBoon.why"
+    },
+    "AphroditeCastBoon": {
+     "fit": 1,
+     "why": "@build.Axe.slots.Ranged.picks.AphroditeCastBoon.why"
+    }
+   }
+  },
+  "Rush": {
+   "name": "@build.Axe.slots.Rush.name",
+   "weight": 2,
+   "picks": {
+    "DemeterSprintBoon": {
+     "fit": 3,
+     "why": "@build.Axe.slots.Rush.picks.DemeterSprintBoon.why"
+    },
+    "ApolloSprintBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Rush.picks.ApolloSprintBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.Axe.slots.Mana.name",
+   "weight": 2,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "AphroditeManaBoon": {
+     "fit": 2,
+     "why": "@build.Axe.slots.Mana.picks.AphroditeManaBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "DoubleStrikeChanceBoon": {
+   "score": 31,
+   "why": "@build.Axe.supports.DoubleStrikeChanceBoon.why"
+  },
+  "ApolloBlindBoon": {
+   "score": 29,
+   "why": "@build.Axe.supports.ApolloBlindBoon.why"
+  },
+  "BlindChanceBoon": {
+   "score": 29,
+   "why": "@build.Axe.supports.BlindChanceBoon.why"
+  }
+ },
+ "hammers": {
+  "AxeDashAttackTrait": {
+   "fit": 5,
+   "why": "@build.Axe.hammers.AxeDashAttackTrait.why",
+   "slot": "Melee"
+  },
+  "AxeAttackRecoveryTrait": {
+   "fit": 4,
+   "why": "@build.Axe.hammers.AxeAttackRecoveryTrait.why",
+   "slot": "Melee"
+  },
+  "AxeRangedWhirlwindTrait": {
+   "fit": 4,
+   "why": "@build.Axe.hammers.AxeRangedWhirlwindTrait.why"
+  },
+  "AxeFreeSpinTrait": {
+   "fit": 3,
+   "why": "@build.Axe.hammers.AxeFreeSpinTrait.why",
+   "slot": "Melee"
+  },
+  "AxeThirdStrikeTrait": {
+   "avoid": true,
+   "why": "@build.Axe.hammers.AxeThirdStrikeTrait.why"
+  }
+ },
+ "plan": {
+  "style": "@build.Axe.plan.style",
+  "start": "@build.Axe.plan.start",
+  "tip": "@build.Axe.plan.tip"
+ }
+}

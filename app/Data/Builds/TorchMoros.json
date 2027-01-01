@@ -1,0 +1,344 @@
+{
+ "id": "TorchMoros",
+ "name": "@build.TorchMoros.name",
+ "weapon": "-",
+ "aspects": [
+  "TorchDetonateAspect"
+ ],
+ "plan": {
+  "style": "@build.TorchMoros.plan.style",
+  "start": "@build.TorchMoros.plan.start",
+  "tip": "@build.TorchMoros.plan.tip"
+ },
+ "slots": {
+  "Melee": {
+   "name": "@build.TorchMoros.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Melee.picks.HeraWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "AphroditeWeaponBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "DemeterWeaponBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Melee.picks.DemeterWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Melee.picks.HestiaWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.TorchMoros.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "PoseidonSpecialBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Secondary.picks.PoseidonSpecialBoon.why"
+    },
+    "HestiaSpecialBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Secondary.picks.HestiaSpecialBoon.why"
+    },
+    "DemeterSpecialBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Secondary.picks.DemeterSpecialBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.TorchMoros.slots.Mana.name",
+   "weight": 3,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.ZeusManaBoon.why"
+    },
+    "HestiaManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.HestiaManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "AresManaBoon": {
+     "fit": 3,
+     "why": "@build.TorchMoros.slots.Mana.picks.AresManaBoon.why"
+    },
+    "AphroditeManaBoon": {
+     "fit": 2,
+     "why": "@build.TorchMoros.slots.Mana.picks.AphroditeManaBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "DoubleExManaBoon": {
+   "score": 36,
+   "why": "@build.TorchMoros.supports.DoubleExManaBoon.why"
+  },
+  "OmegaHeraProjectileBoon": {
+   "score": 34,
+   "why": "@build.TorchMoros.supports.OmegaHeraProjectileBoon.why"
+  },
+  "MoneyDamageBoon": {
+   "score": 34,
+   "why": "@build.TorchMoros.supports.MoneyDamageBoon.why"
+  },
+  "ManaSpearBoon": {
+   "score": 34,
+   "why": "@build.TorchMoros.supports.ManaSpearBoon.why"
+  },
+  "OmegaPoseidonProjectileBoon": {
+   "score": 33,
+   "why": "@build.TorchMoros.supports.OmegaPoseidonProjectileBoon.why"
+  },
+  "SlowExAttackBoon": {
+   "score": 33,
+   "why": "@build.TorchMoros.supports.SlowExAttackBoon.why"
+  },
+  "FireballManaSpecialBoon": {
+   "score": 33,
+   "why": "@build.TorchMoros.supports.FireballManaSpecialBoon.why"
+  },
+  "OmegaDelayedDamageBoon": {
+   "score": 33,
+   "why": "@build.TorchMoros.supports.OmegaDelayedDamageBoon.why"
+  },
+  "WeakVulnerabilityBoon": {
+   "score": 31,
+   "why": "@build.TorchMoros.supports.WeakVulnerabilityBoon.why"
+  },
+  "WeakPotencyBoon": {
+   "score": 30,
+   "why": "@build.TorchMoros.supports.WeakPotencyBoon.why"
+  },
+  "CastNovaBoon": {
+   "score": 30,
+   "why": "@build.TorchMoros.supports.CastNovaBoon.why"
+  },
+  "RootDurationBoon": {
+   "score": 30,
+   "why": "@build.TorchMoros.supports.RootDurationBoon.why"
+  },
+  "SpellPotionTrait": {
+   "score": 32,
+   "why": "@build.TorchMoros.supports.SpellPotionTrait.why"
+  }
+ },
+ "hammers": {
+  "TorchDiscountExAttackTrait": {
+   "fit": 5,
+   "why": "@build.TorchMoros.hammers.TorchDiscountExAttackTrait.why",
+   "slot": "Melee"
+  },
+  "TorchAttackSpeedTrait": {
+   "fit": 4,
+   "why": "@build.TorchMoros.hammers.TorchAttackSpeedTrait.why",
+   "slot": "Melee"
+  },
+  "TorchMoveSpeedTrait": {
+   "fit": 4,
+   "why": "@build.TorchMoros.hammers.TorchMoveSpeedTrait.why",
+   "slot": "Melee"
+  },
+  "TorchSpinAttackTrait": {
+   "fit": 4,
+   "why": "@build.TorchMoros.hammers.TorchSpinAttackTrait.why",
+   "slot": "Melee"
+  },
+  "TorchSpecialSpeedTrait": {
+   "fit": 3,
+   "why": "@build.TorchMoros.hammers.TorchSpecialSpeedTrait.why",
+   "slot": "Secondary"
+  },
+  "TorchExSpecialCountTrait": {
+   "fit": 3,
+   "why": "@build.TorchMoros.hammers.TorchExSpecialCountTrait.why",
+   "slot": "Secondary"
+  },
+  "TorchSpecialImpactTrait": {
+   "fit": 3,
+   "why": "@build.TorchMoros.hammers.TorchSpecialImpactTrait.why",
+   "slot": "Secondary"
+  },
+  "TorchOrbitPointTrait": {
+   "fit": 2,
+   "why": "@build.TorchMoros.hammers.TorchOrbitPointTrait.why",
+   "slot": "Secondary"
+  },
+  "TorchLongevityTrait": {
+   "fit": 2,
+   "why": "@build.TorchMoros.hammers.TorchLongevityTrait.why",
+   "slot": "Secondary"
+  },
+  "TorchEnhancedAttackTrait": {
+   "fit": 2,
+   "why": "@build.TorchMoros.hammers.TorchEnhancedAttackTrait.why",
+   "slot": "Melee"
+  },
+  "TorchSpecialLineTrait": {
+   "fit": 1,
+   "why": "@build.TorchMoros.hammers.TorchSpecialLineTrait.why",
+   "slot": "Secondary"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-moros-build-hades-2/",
+    "date": "@build.TorchMoros.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "HeraWeaponBoon": [
+    0
+   ],
+   "ApolloWeaponBoon": [
+    0,
+    1,
+    2
+   ],
+   "AphroditeWeaponBoon": [
+    0
+   ],
+   "DemeterWeaponBoon": [
+    0
+   ],
+   "HestiaWeaponBoon": [
+    2
+   ],
+   "ZeusSpecialBoon": [
+    0,
+    2
+   ],
+   "PoseidonSpecialBoon": [
+    0
+   ],
+   "HestiaSpecialBoon": [
+    0
+   ],
+   "DemeterSpecialBoon": [
+    1
+   ],
+   "HeraManaBoon": [
+    0
+   ],
+   "ApolloManaBoon": [
+    0
+   ],
+   "ZeusManaBoon": [
+    0
+   ],
+   "HestiaManaBoon": [
+    0
+   ],
+   "PoseidonManaBoon": [
+    0
+   ],
+   "AresManaBoon": [
+    0
+   ],
+   "AphroditeManaBoon": [
+    1
+   ],
+   "DoubleExManaBoon": [
+    0
+   ],
+   "OmegaHeraProjectileBoon": [
+    0
+   ],
+   "MoneyDamageBoon": [
+    0
+   ],
+   "ManaSpearBoon": [
+    0
+   ],
+   "OmegaPoseidonProjectileBoon": [
+    0
+   ],
+   "SlowExAttackBoon": [
+    0,
+    1
+   ],
+   "FireballManaSpecialBoon": [
+    0
+   ],
+   "OmegaDelayedDamageBoon": [
+    0
+   ],
+   "WeakVulnerabilityBoon": [
+    1
+   ],
+   "WeakPotencyBoon": [
+    1
+   ],
+   "CastNovaBoon": [
+    1
+   ],
+   "RootDurationBoon": [
+    1
+   ],
+   "SpellPotionTrait": [
+    1
+   ],
+   "TorchDiscountExAttackTrait": [
+    0,
+    1
+   ],
+   "TorchAttackSpeedTrait": [
+    0
+   ],
+   "TorchMoveSpeedTrait": [
+    0
+   ],
+   "TorchSpinAttackTrait": [
+    0
+   ],
+   "TorchSpecialSpeedTrait": [
+    0
+   ],
+   "TorchExSpecialCountTrait": [
+    0
+   ]
+  },
+  "split": {}
+ }
+}

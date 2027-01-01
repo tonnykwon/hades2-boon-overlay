@@ -1,0 +1,496 @@
+{
+ "id": "StaffMomus",
+ "name": "@build.StaffMomus.name",
+ "weapon": "-",
+ "aspects": [
+  "StaffSelfHitAspect"
+ ],
+ "plan": {
+  "style": "@build.StaffMomus.plan.style",
+  "start": "@build.StaffMomus.plan.start",
+  "tip": "@build.StaffMomus.plan.tip"
+ },
+ "slots": {
+  "Mana": {
+   "name": "@build.StaffMomus.slots.Mana.name",
+   "weight": 4,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.ZeusManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "DemeterManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.DemeterManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "HestiaManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Mana.picks.HestiaManaBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.StaffMomus.slots.Ranged.name",
+   "weight": 4,
+   "picks": {
+    "DemeterCastBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "PoseidonCastBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Ranged.picks.PoseidonCastBoon.why"
+    },
+    "AresCastBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Ranged.picks.AresCastBoon.why"
+    }
+   }
+  },
+  "Melee": {
+   "name": "@build.StaffMomus.slots.Melee.name",
+   "weight": 3,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Melee.picks.HeraWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "HephaestusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Melee.picks.HephaestusWeaponBoon.why"
+    },
+    "DemeterWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Melee.picks.DemeterWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.StaffMomus.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "AphroditeSpecialBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Secondary.picks.AphroditeSpecialBoon.why"
+    },
+    "ApolloSpecialBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Secondary.picks.ApolloSpecialBoon.why"
+    },
+    "HeraSpecialBoon": {
+     "fit": 3,
+     "why": "@build.StaffMomus.slots.Secondary.picks.HeraSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "HephaestusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    },
+    "DemeterSpecialBoon": {
+     "fit": 2,
+     "why": "@build.StaffMomus.slots.Secondary.picks.DemeterSpecialBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [
+  {
+   "hammer": "StaffDoubleAttackTrait",
+   "slot": "Melee",
+   "weight": 4,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 4,
+     "why": "@build.StaffMomus.pivots.StaffDoubleAttackTrait.Melee.picks.AphroditeWeaponBoon.why"
+    }
+   }
+  }
+ ],
+ "supports": {
+  "PoseidonExCastBoon": {
+   "score": 34,
+   "why": "@build.StaffMomus.supports.PoseidonExCastBoon.why"
+  },
+  "SlowExAttackBoon": {
+   "score": 32,
+   "why": "@build.StaffMomus.supports.SlowExAttackBoon.why"
+  },
+  "CastAttachBoon": {
+   "score": 32,
+   "why": "@build.StaffMomus.supports.CastAttachBoon.why"
+  },
+  "FireballManaSpecialBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.FireballManaSpecialBoon.why"
+  },
+  "ManaBurstBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.ManaBurstBoon.why"
+  },
+  "SelfCastBoon": {
+   "score": 35,
+   "why": "@build.StaffMomus.supports.SelfCastBoon.why"
+  },
+  "AresExCastBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.AresExCastBoon.why"
+  },
+  "ApolloCastAreaBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.ApolloCastAreaBoon.why"
+  },
+  "HermesCastDiscountBoon": {
+   "score": 33,
+   "why": "@build.StaffMomus.supports.HermesCastDiscountBoon.why"
+  },
+  "DoubleBoltBoon": {
+   "score": 30,
+   "why": "@build.StaffMomus.supports.DoubleBoltBoon.why",
+   "anyBoon": [
+    "ZeusCastBoon",
+    "ZeusWeaponBoon",
+    "ZeusSpecialBoon"
+   ]
+  },
+  "CastAnywhereBoon": {
+   "score": 30,
+   "why": "@build.StaffMomus.supports.CastAnywhereBoon.why",
+   "anyBoon": [
+    "ZeusCastBoon"
+   ]
+  },
+  "FocusLightningBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.FocusLightningBoon.why",
+   "anyHammer": [
+    "StaffOneWayAttackTrait",
+    "StaffAttackRecoveryTrait"
+   ]
+  },
+  "OmegaDelayedDamageBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.OmegaDelayedDamageBoon.why"
+  },
+  "WeaponUpgradeBoon": {
+   "score": 31,
+   "why": "@build.StaffMomus.supports.WeaponUpgradeBoon.why"
+  }
+ },
+ "hammers": {
+  "StaffSecondStageTrait": {
+   "fit": 5,
+   "why": "@build.StaffMomus.hammers.StaffSecondStageTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffOneWayAttackTrait": {
+   "fit": 5,
+   "why": "@build.StaffMomus.hammers.StaffOneWayAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffTripleShotTrait": {
+   "fit": 5,
+   "why": "@build.StaffMomus.hammers.StaffTripleShotTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffAttackRecoveryTrait": {
+   "fit": 3,
+   "why": "@build.StaffMomus.hammers.StaffAttackRecoveryTrait.why",
+   "slot": "Melee"
+  },
+  "StaffFastSpecialTrait": {
+   "fit": 3,
+   "why": "@build.StaffMomus.hammers.StaffFastSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffDoubleAttackTrait": {
+   "fit": 3,
+   "why": "@build.StaffMomus.hammers.StaffDoubleAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffExAoETrait": {
+   "fit": 2,
+   "why": "@build.StaffMomus.hammers.StaffExAoETrait.why",
+   "slot": "Melee"
+  },
+  "StaffExHealTrait": {
+   "fit": 3,
+   "why": "@build.StaffMomus.hammers.StaffExHealTrait.why",
+   "slot": "Melee"
+  },
+  "StaffPowershotTrait": {
+   "fit": 2,
+   "why": "@build.StaffMomus.hammers.StaffPowershotTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffJumpSpecialTrait": {
+   "fit": 2,
+   "why": "@build.StaffMomus.hammers.StaffJumpSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffLongAttackTrait": {
+   "fit": 2,
+   "why": "@build.StaffMomus.hammers.StaffLongAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffDashAttackTrait": {
+   "fit": 2,
+   "why": "@build.StaffMomus.hammers.StaffDashAttackTrait.why",
+   "slot": "Melee"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "AppMedia",
+    "url": "https://appmedia.jp/?p=79202867",
+    "date": "@build.StaffMomus.guides.sources.AppMedia.date",
+    "weight": 0.5
+   },
+   {
+    "name": "NoobFeed",
+    "url": "https://www.noobfeed.com/articles/hades-ii-guide-witchs-staff-build",
+    "date": "@build.StaffMomus.guides.sources.NoobFeed.date",
+    "weight": 0.5
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-momus-build-hades-2/",
+    "date": "@build.StaffMomus.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "HeraManaBoon": [
+    0
+   ],
+   "ZeusManaBoon": [
+    0
+   ],
+   "PoseidonManaBoon": [
+    0
+   ],
+   "DemeterManaBoon": [
+    0,
+    2
+   ],
+   "ApolloManaBoon": [
+    0,
+    2,
+    3
+   ],
+   "HestiaManaBoon": [
+    0
+   ],
+   "DemeterCastBoon": [
+    0
+   ],
+   "ZeusCastBoon": [
+    0
+   ],
+   "PoseidonCastBoon": [
+    0
+   ],
+   "AresCastBoon": [
+    0
+   ],
+   "AphroditeWeaponBoon": [
+    0
+   ],
+   "ApolloWeaponBoon": [
+    0,
+    2,
+    3,
+    4
+   ],
+   "HeraWeaponBoon": [
+    0
+   ],
+   "ZeusWeaponBoon": [
+    0,
+    4
+   ],
+   "HephaestusWeaponBoon": [
+    0
+   ],
+   "DemeterWeaponBoon": [
+    0,
+    2
+   ],
+   "AphroditeSpecialBoon": [
+    0
+   ],
+   "ApolloSpecialBoon": [
+    0
+   ],
+   "HeraSpecialBoon": [
+    0
+   ],
+   "ZeusSpecialBoon": [
+    0
+   ],
+   "HephaestusSpecialBoon": [
+    0
+   ],
+   "DemeterSpecialBoon": [
+    0
+   ],
+   "PoseidonExCastBoon": [
+    0
+   ],
+   "SlowExAttackBoon": [
+    0
+   ],
+   "CastAttachBoon": [
+    0
+   ],
+   "FireballManaSpecialBoon": [
+    0
+   ],
+   "ManaBurstBoon": [
+    0
+   ],
+   "SelfCastBoon": [
+    0
+   ],
+   "AresExCastBoon": [
+    0
+   ],
+   "ApolloCastAreaBoon": [
+    0,
+    1
+   ],
+   "HermesCastDiscountBoon": [
+    0
+   ],
+   "DoubleBoltBoon": [
+    0
+   ],
+   "CastAnywhereBoon": [
+    0,
+    2
+   ],
+   "FocusLightningBoon": [
+    0
+   ],
+   "OmegaDelayedDamageBoon": [
+    0
+   ],
+   "WeaponUpgradeBoon": [
+    0
+   ],
+   "StaffSecondStageTrait": [
+    0,
+    2,
+    4
+   ],
+   "StaffOneWayAttackTrait": [
+    0,
+    3
+   ],
+   "StaffTripleShotTrait": [
+    0,
+    2
+   ],
+   "AresWeaponBoon": [
+    1
+   ],
+   "HestiaSpecialBoon": [
+    1
+   ],
+   "HephaestusCastBoon": [
+    1
+   ],
+   "ApolloSprintBoon": [
+    1
+   ],
+   "AresManaBoon": [
+    1
+   ],
+   "AresStatusDoubleDamageBoon": [
+    1
+   ],
+   "LowHealthLifestealBoon": [
+    1
+   ],
+   "AntiArmorBoon": [
+    1
+   ],
+   "HermesSpecialBoon": [
+    1,
+    2
+   ],
+   "ElementalDamageBoon": [
+    1
+   ],
+   "StaffExAoETrait": [
+    1,
+    2,
+    3
+   ],
+   "StaffExHealTrait": [
+    1,
+    2,
+    3
+   ],
+   "DoubleExManaBoon": [
+    2,
+    3
+   ],
+   "CastProjectileBoon": [
+    2
+   ],
+   "StaffPowershotTrait": [
+    2
+   ],
+   "PoseidonSpecialBoon": [
+    4
+   ]
+  },
+  "split": {
+   "MagicCrit": "@build.StaffMomus.guides.split.MagicCrit"
+  }
+ }
+}

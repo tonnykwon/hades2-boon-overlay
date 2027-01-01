@@ -1,0 +1,447 @@
+{
+ "id": "DaggerPan",
+ "name": "@build.DaggerPan.name",
+ "weapon": "-",
+ "aspects": [
+  "DaggerHomingThrowAspect"
+ ],
+ "plan": {
+  "style": "@build.DaggerPan.plan.style",
+  "start": "@build.DaggerPan.plan.start",
+  "tip": "@build.DaggerPan.plan.tip"
+ },
+ "slots": {
+  "Secondary": {
+   "name": "@build.DaggerPan.slots.Secondary.name",
+   "weight": 4,
+   "picks": {
+    "PoseidonSpecialBoon": {
+     "fit": 3,
+     "why": "@build.DaggerPan.slots.Secondary.picks.PoseidonSpecialBoon.why"
+    },
+    "HestiaSpecialBoon": {
+     "fit": 3,
+     "why": "@build.DaggerPan.slots.Secondary.picks.HestiaSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.DaggerPan.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "AphroditeSpecialBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Secondary.picks.AphroditeSpecialBoon.why"
+    },
+    "ApolloSpecialBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Secondary.picks.ApolloSpecialBoon.why"
+    },
+    "HephaestusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.DaggerPan.slots.Ranged.name",
+   "weight": 3,
+   "picks": {
+    "HeraCastBoon": {
+     "fit": 3,
+     "why": "@build.DaggerPan.slots.Ranged.picks.HeraCastBoon.why"
+    },
+    "DemeterCastBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "AphroditeCastBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Ranged.picks.AphroditeCastBoon.why"
+    },
+    "HephaestusCastBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Ranged.picks.HephaestusCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.DaggerPan.slots.Mana.name",
+   "weight": 3,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 3,
+     "why": "@build.DaggerPan.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Mana.picks.ZeusManaBoon.why"
+    },
+    "DemeterManaBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Mana.picks.DemeterManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Mana.picks.ApolloManaBoon.why"
+    }
+   }
+  },
+  "Melee": {
+   "name": "@build.DaggerPan.slots.Melee.name",
+   "weight": 1,
+   "picks": {
+    "DemeterWeaponBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Melee.picks.DemeterWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 2,
+     "why": "@build.DaggerPan.slots.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "HephaestusWeaponBoon": {
+     "fit": 1,
+     "why": "@build.DaggerPan.slots.Melee.picks.HephaestusWeaponBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "BurnConsumeBoon": {
+   "score": 36,
+   "why": "@build.DaggerPan.supports.BurnConsumeBoon.why"
+  },
+  "PoseidonStatusBoon": {
+   "score": 34,
+   "why": "@build.DaggerPan.supports.PoseidonStatusBoon.why"
+  },
+  "CastAnywhereBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.CastAnywhereBoon.why"
+  },
+  "CastProjectileBoon": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.CastProjectileBoon.why"
+  },
+  "ApolloCastAreaBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.ApolloCastAreaBoon.why"
+  },
+  "FireballManaSpecialBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.FireballManaSpecialBoon.why"
+  },
+  "OmegaHeraProjectileBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.OmegaHeraProjectileBoon.why"
+  },
+  "OmegaPoseidonProjectileBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.OmegaPoseidonProjectileBoon.why"
+  },
+  "OmegaDelayedDamageBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.OmegaDelayedDamageBoon.why"
+  },
+  "ZeusManaBoltBoon": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.ZeusManaBoltBoon.why"
+  },
+  "FocusLightningBoon": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.FocusLightningBoon.why"
+  },
+  "ReboundingSparkBoon": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.ReboundingSparkBoon.why"
+  },
+  "BurnRefreshBoon": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.BurnRefreshBoon.why"
+  },
+  "OmegaZeroBurnBoon": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.OmegaZeroBurnBoon.why"
+  },
+  "BurnStackBoon": {
+   "score": 30,
+   "why": "@build.DaggerPan.supports.BurnStackBoon.why"
+  },
+  "ElementalBaseDamageBoon": {
+   "score": 31,
+   "why": "@build.DaggerPan.supports.ElementalBaseDamageBoon.why"
+  },
+  "ApolloBlindBoon": {
+   "score": 30,
+   "why": "@build.DaggerPan.supports.ApolloBlindBoon.why"
+  },
+  "HermesSpecialBoon": {
+   "score": 34,
+   "why": "@build.DaggerPan.supports.HermesSpecialBoon.why",
+   "guess": true
+  },
+  "WeaponUpgradeBoon": {
+   "score": 30,
+   "why": "@build.DaggerPan.supports.WeaponUpgradeBoon.why"
+  },
+  "SpellMeteorTrait": {
+   "score": 34,
+   "why": "@build.DaggerPan.supports.SpellMeteorTrait.why"
+  },
+  "SpellTransformTrait": {
+   "score": 33,
+   "why": "@build.DaggerPan.supports.SpellTransformTrait.why"
+  },
+  "SpellPolymorphTrait": {
+   "score": 32,
+   "why": "@build.DaggerPan.supports.SpellPolymorphTrait.why"
+  },
+  "HadesCastProjectileBoon": {
+   "score": 28,
+   "why": "@build.DaggerPan.supports.HadesCastProjectileBoon.why"
+  }
+ },
+ "hammers": {
+  "DaggerDashAttackTripleTrait": {
+   "fit": 5,
+   "why": "@build.DaggerPan.hammers.DaggerDashAttackTripleTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerChargeStageSkipTrait": {
+   "fit": 4,
+   "why": "@build.DaggerPan.hammers.DaggerChargeStageSkipTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerSpecialFanTrait": {
+   "fit": 4,
+   "why": "@build.DaggerPan.hammers.DaggerSpecialFanTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerSpecialReturnTrait": {
+   "fit": 3,
+   "why": "@build.DaggerPan.hammers.DaggerSpecialReturnTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerSpecialConsecutiveTrait": {
+   "fit": 3,
+   "why": "@build.DaggerPan.hammers.DaggerSpecialConsecutiveTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerSpecialLineTrait": {
+   "fit": 2,
+   "why": "@build.DaggerPan.hammers.DaggerSpecialLineTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerSpecialJumpTrait": {
+   "fit": 2,
+   "why": "@build.DaggerPan.hammers.DaggerSpecialJumpTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerBlinkAoETrait": {
+   "fit": 1,
+   "why": "@build.DaggerPan.hammers.DaggerBlinkAoETrait.why"
+  },
+  "DaggerRapidAttackTrait": {
+   "fit": 1,
+   "why": "@build.DaggerPan.hammers.DaggerRapidAttackTrait.why"
+  },
+  "DaggerBackstabTrait": {
+   "fit": 1,
+   "why": "@build.DaggerPan.hammers.DaggerBackstabTrait.why"
+  },
+  "DaggerFinalHitTrait": {
+   "fit": 1,
+   "why": "@build.DaggerPan.hammers.DaggerFinalHitTrait.why"
+  },
+  "DaggerAttackFinisherTrait": {
+   "fit": 1,
+   "why": "@build.DaggerPan.hammers.DaggerAttackFinisherTrait.why"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-pan-build-hades-2/",
+    "date": "@build.DaggerPan.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "PoseidonSpecialBoon": [
+    0,
+    2
+   ],
+   "HestiaSpecialBoon": [
+    0
+   ],
+   "ZeusSpecialBoon": [
+    0,
+    1
+   ],
+   "AphroditeSpecialBoon": [
+    0
+   ],
+   "ApolloSpecialBoon": [
+    0
+   ],
+   "HephaestusSpecialBoon": [
+    2
+   ],
+   "HeraCastBoon": [
+    0
+   ],
+   "DemeterCastBoon": [
+    2
+   ],
+   "AphroditeCastBoon": [
+    2
+   ],
+   "HephaestusCastBoon": [
+    1
+   ],
+   "HeraManaBoon": [
+    0
+   ],
+   "ZeusManaBoon": [
+    0
+   ],
+   "DemeterManaBoon": [
+    0,
+    2
+   ],
+   "ApolloManaBoon": [
+    0
+   ],
+   "DemeterWeaponBoon": [
+    0
+   ],
+   "ZeusWeaponBoon": [
+    0,
+    2
+   ],
+   "AresWeaponBoon": [
+    0,
+    2
+   ],
+   "PoseidonWeaponBoon": [
+    1
+   ],
+   "HephaestusWeaponBoon": [
+    0
+   ],
+   "BurnConsumeBoon": [
+    0
+   ],
+   "PoseidonStatusBoon": [
+    0
+   ],
+   "CastAnywhereBoon": [
+    0
+   ],
+   "CastProjectileBoon": [
+    0
+   ],
+   "ApolloCastAreaBoon": [
+    0,
+    1
+   ],
+   "FireballManaSpecialBoon": [
+    0
+   ],
+   "OmegaHeraProjectileBoon": [
+    0
+   ],
+   "OmegaPoseidonProjectileBoon": [
+    0
+   ],
+   "OmegaDelayedDamageBoon": [
+    0,
+    1
+   ],
+   "ZeusManaBoltBoon": [
+    0,
+    1
+   ],
+   "FocusLightningBoon": [
+    0,
+    1
+   ],
+   "ReboundingSparkBoon": [
+    1
+   ],
+   "BurnRefreshBoon": [
+    0
+   ],
+   "OmegaZeroBurnBoon": [
+    0
+   ],
+   "BurnStackBoon": [
+    0
+   ],
+   "ElementalBaseDamageBoon": [
+    0
+   ],
+   "ApolloBlindBoon": [
+    0
+   ],
+   "WeaponUpgradeBoon": [
+    2
+   ],
+   "SpellMeteorTrait": [
+    0
+   ],
+   "SpellTransformTrait": [
+    0
+   ],
+   "SpellPolymorphTrait": [
+    1
+   ],
+   "HadesCastProjectileBoon": [
+    0
+   ],
+   "DaggerDashAttackTripleTrait": [
+    0
+   ],
+   "DaggerChargeStageSkipTrait": [
+    0
+   ],
+   "DaggerSpecialFanTrait": [
+    0,
+    1
+   ],
+   "DaggerSpecialReturnTrait": [
+    0
+   ],
+   "DaggerSpecialConsecutiveTrait": [
+    0
+   ],
+   "DaggerSpecialLineTrait": [
+    0
+   ],
+   "DaggerSpecialJumpTrait": [
+    1
+   ]
+  },
+  "split": {}
+ }
+}

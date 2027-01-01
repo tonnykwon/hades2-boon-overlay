@@ -1,0 +1,403 @@
+{
+ "id": "StaffCirce",
+ "name": "@build.StaffCirce.name",
+ "weapon": "-",
+ "aspects": [
+  "StaffClearCastAspect"
+ ],
+ "plan": {
+  "style": "@build.StaffCirce.plan.style",
+  "start": "@build.StaffCirce.plan.start",
+  "tip": "@build.StaffCirce.plan.tip"
+ },
+ "slots": {
+  "Ranged": {
+   "name": "@build.StaffCirce.slots.Ranged.name",
+   "weight": 4,
+   "picks": {
+    "ZeusCastBoon": {
+     "fit": 3,
+     "why": "@build.StaffCirce.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "DemeterCastBoon": {
+     "fit": 3,
+     "why": "@build.StaffCirce.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "ApolloCastBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Ranged.picks.ApolloCastBoon.why"
+    },
+    "HephaestusCastBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Ranged.picks.HephaestusCastBoon.why"
+    },
+    "HestiaCastBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Ranged.picks.HestiaCastBoon.why"
+    },
+    "PoseidonCastBoon": {
+     "fit": 1,
+     "why": "@build.StaffCirce.slots.Ranged.picks.PoseidonCastBoon.why"
+    },
+    "AresCastBoon": {
+     "fit": 1,
+     "why": "@build.StaffCirce.slots.Ranged.picks.AresCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.StaffCirce.slots.Mana.name",
+   "weight": 3,
+   "picks": {
+    "ApolloManaBoon": {
+     "fit": 3,
+     "why": "@build.StaffCirce.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "HeraManaBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Mana.picks.ZeusManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "AresManaBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Mana.picks.AresManaBoon.why"
+    },
+    "HestiaManaBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Mana.picks.HestiaManaBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.StaffCirce.slots.Secondary.name",
+   "weight": 2,
+   "picks": {
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.StaffCirce.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "HestiaSpecialBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Secondary.picks.HestiaSpecialBoon.why"
+    }
+   }
+  },
+  "Melee": {
+   "name": "@build.StaffCirce.slots.Melee.name",
+   "weight": 2,
+   "picks": {
+    "ZeusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 2,
+     "why": "@build.StaffCirce.slots.Melee.picks.PoseidonWeaponBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "CastAttachBoon": {
+   "score": 36,
+   "why": "@build.StaffCirce.supports.CastAttachBoon.why"
+  },
+  "PoseidonExCastBoon": {
+   "score": 35,
+   "why": "@build.StaffCirce.supports.PoseidonExCastBoon.why"
+  },
+  "ApolloExCastBoon": {
+   "score": 35,
+   "why": "@build.StaffCirce.supports.ApolloExCastBoon.why"
+  },
+  "DoubleBoltBoon": {
+   "score": 35,
+   "why": "@build.StaffCirce.supports.DoubleBoltBoon.why"
+  },
+  "AresExCastBoon": {
+   "score": 34,
+   "why": "@build.StaffCirce.supports.AresExCastBoon.why"
+  },
+  "CastNovaBoon": {
+   "score": 34,
+   "why": "@build.StaffCirce.supports.CastNovaBoon.why"
+  },
+  "CastAnywhereBoon": {
+   "score": 34,
+   "why": "@build.StaffCirce.supports.CastAnywhereBoon.why"
+  },
+  "HermesCastDiscountBoon": {
+   "score": 34,
+   "why": "@build.StaffCirce.supports.HermesCastDiscountBoon.why"
+  },
+  "ApolloCastAreaBoon": {
+   "score": 34,
+   "why": "@build.StaffCirce.supports.ApolloCastAreaBoon.why"
+  },
+  "SprintEchoBoon": {
+   "score": 33,
+   "why": "@build.StaffCirce.supports.SprintEchoBoon.why"
+  },
+  "OmegaDelayedDamageBoon": {
+   "score": 33,
+   "why": "@build.StaffCirce.supports.OmegaDelayedDamageBoon.why"
+  },
+  "OmegaHeraProjectileBoon": {
+   "score": 33,
+   "why": "@build.StaffCirce.supports.OmegaHeraProjectileBoon.why"
+  },
+  "AutoRevengeBoon": {
+   "score": 32,
+   "why": "@build.StaffCirce.supports.AutoRevengeBoon.why"
+  },
+  "ElementalDamageFloorBoon": {
+   "score": 31,
+   "why": "@build.StaffCirce.supports.ElementalDamageFloorBoon.why"
+  },
+  "SelfCastBoon": {
+   "score": 31,
+   "why": "@build.StaffCirce.supports.SelfCastBoon.why"
+  },
+  "SpellTransformTrait": {
+   "score": 35,
+   "why": "@build.StaffCirce.supports.SpellTransformTrait.why"
+  }
+ },
+ "hammers": {
+  "StaffTripleShotTrait": {
+   "fit": 5,
+   "why": "@build.StaffCirce.hammers.StaffTripleShotTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffOneWayAttackTrait": {
+   "fit": 5,
+   "why": "@build.StaffCirce.hammers.StaffOneWayAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffFastSpecialTrait": {
+   "fit": 4,
+   "why": "@build.StaffCirce.hammers.StaffFastSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffAttackRecoveryTrait": {
+   "fit": 4,
+   "why": "@build.StaffCirce.hammers.StaffAttackRecoveryTrait.why",
+   "slot": "Melee"
+  },
+  "StaffDoubleAttackTrait": {
+   "fit": 3,
+   "why": "@build.StaffCirce.hammers.StaffDoubleAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffDashAttackTrait": {
+   "fit": 3,
+   "why": "@build.StaffCirce.hammers.StaffDashAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffSecondStageTrait": {
+   "fit": 2,
+   "why": "@build.StaffCirce.hammers.StaffSecondStageTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffPowershotTrait": {
+   "fit": 2,
+   "why": "@build.StaffCirce.hammers.StaffPowershotTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffExHealTrait": {
+   "fit": 2,
+   "why": "@build.StaffCirce.hammers.StaffExHealTrait.why",
+   "slot": "Melee"
+  },
+  "StaffExAoETrait": {
+   "fit": 2,
+   "why": "@build.StaffCirce.hammers.StaffExAoETrait.why",
+   "slot": "Melee"
+  },
+  "StaffJumpSpecialTrait": {
+   "fit": 2,
+   "why": "@build.StaffCirce.hammers.StaffJumpSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffLongAttackTrait": {
+   "fit": 1,
+   "why": "@build.StaffCirce.hammers.StaffLongAttackTrait.why",
+   "slot": "Melee"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-circe-build-hades-2/",
+    "date": "@build.StaffCirce.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "ZeusCastBoon": [
+    0,
+    1
+   ],
+   "DemeterCastBoon": [
+    0,
+    2
+   ],
+   "ApolloCastBoon": [
+    0
+   ],
+   "HephaestusCastBoon": [
+    0
+   ],
+   "HestiaCastBoon": [
+    0
+   ],
+   "PoseidonCastBoon": [
+    2
+   ],
+   "ApolloManaBoon": [
+    0
+   ],
+   "HeraManaBoon": [
+    0
+   ],
+   "ZeusManaBoon": [
+    0
+   ],
+   "PoseidonManaBoon": [
+    0
+   ],
+   "AresManaBoon": [
+    1
+   ],
+   "HestiaManaBoon": [
+    2
+   ],
+   "ZeusSpecialBoon": [
+    0
+   ],
+   "AresSpecialBoon": [
+    0
+   ],
+   "HestiaSpecialBoon": [
+    1
+   ],
+   "ZeusWeaponBoon": [
+    2
+   ],
+   "ApolloWeaponBoon": [
+    2
+   ],
+   "AresWeaponBoon": [
+    0
+   ],
+   "PoseidonWeaponBoon": [
+    1
+   ],
+   "CastAttachBoon": [
+    0
+   ],
+   "PoseidonExCastBoon": [
+    0
+   ],
+   "ApolloExCastBoon": [
+    0
+   ],
+   "DoubleBoltBoon": [
+    0,
+    1
+   ],
+   "AresExCastBoon": [
+    0
+   ],
+   "CastNovaBoon": [
+    0,
+    1
+   ],
+   "CastAnywhereBoon": [
+    0
+   ],
+   "HermesCastDiscountBoon": [
+    0,
+    1
+   ],
+   "ApolloCastAreaBoon": [
+    1
+   ],
+   "SprintEchoBoon": [
+    0
+   ],
+   "OmegaDelayedDamageBoon": [
+    0
+   ],
+   "OmegaHeraProjectileBoon": [
+    0
+   ],
+   "AutoRevengeBoon": [
+    0
+   ],
+   "ElementalDamageFloorBoon": [
+    0
+   ],
+   "SelfCastBoon": [
+    0
+   ],
+   "SpellTransformTrait": [
+    0
+   ],
+   "StaffTripleShotTrait": [
+    0
+   ],
+   "StaffOneWayAttackTrait": [
+    0,
+    1
+   ],
+   "StaffFastSpecialTrait": [
+    0
+   ],
+   "StaffAttackRecoveryTrait": [
+    0,
+    1
+   ],
+   "StaffDoubleAttackTrait": [
+    0
+   ],
+   "StaffDashAttackTrait": [
+    0
+   ]
+  },
+  "split": {}
+ }
+}

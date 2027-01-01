@@ -1,0 +1,188 @@
+{
+ "id": "Staff",
+ "name": "@build.Staff.name",
+ "weapon": "WeaponStaffSwing",
+ "aspects": [
+  "DummyWeaponStaff",
+  "BaseStaffAspect"
+ ],
+ "slots": {
+  "Secondary": {
+   "name": "@build.Staff.slots.Secondary.name",
+   "weight": 4,
+   "picks": {
+    "AphroditeSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Staff.slots.Secondary.picks.AphroditeSpecialBoon.why"
+    },
+    "ApolloSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Staff.slots.Secondary.picks.ApolloSpecialBoon.why"
+    },
+    "HeraSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Staff.slots.Secondary.picks.HeraSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Staff.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "HephaestusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Staff.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    }
+   }
+  },
+  "Melee": {
+   "name": "@build.Staff.slots.Melee.name",
+   "weight": 3,
+   "picks": {
+    "ZeusWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "HephaestusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Staff.slots.Melee.picks.HephaestusWeaponBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [
+  {
+   "hammer": "StaffDoubleAttackTrait",
+   "slot": "Melee",
+   "weight": 3,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.AresWeaponBoon.why"
+    },
+    "DemeterWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.DemeterWeaponBoon.why"
+    },
+    "HephaestusWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.HephaestusWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.HeraWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.HestiaWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Staff.pivots.StaffDoubleAttackTrait.Melee.picks.ZeusWeaponBoon.why"
+    }
+   }
+  },
+  {
+   "hammer": "StaffOneWayAttackTrait",
+   "slot": "Melee",
+   "weight": 5,
+   "picks": {
+    "HestiaWeaponBoon": {
+     "fit": 4,
+     "why": "@build.Staff.pivots.StaffOneWayAttackTrait.Melee.picks.HestiaWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 4,
+     "why": "@build.Staff.pivots.StaffOneWayAttackTrait.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 4,
+     "why": "@build.Staff.pivots.StaffOneWayAttackTrait.Melee.picks.ZeusWeaponBoon.why"
+    }
+   }
+  },
+  {
+   "hammer": "StaffOneWayAttackTrait",
+   "slot": "Mana",
+   "weight": 3,
+   "picks": {
+    "HestiaManaBoon": {
+     "fit": 4,
+     "why": "@build.Staff.pivots.StaffOneWayAttackTrait.Mana.picks.HestiaManaBoon.why"
+    }
+   }
+  }
+ ],
+ "supports": {
+  "FocusLightningBoon": {
+   "score": 34,
+   "why": "@build.Staff.supports.FocusLightningBoon.why",
+   "anyHammer": [
+    "StaffOneWayAttackTrait",
+    "StaffDoubleAttackTrait",
+    "StaffAttackRecoveryTrait"
+   ]
+  },
+  "FireballManaSpecialBoon": {
+   "score": 31,
+   "why": "@build.Staff.supports.FireballManaSpecialBoon.why"
+  }
+ },
+ "hammers": {
+  "StaffTripleShotTrait": {
+   "fit": 5,
+   "why": "@build.Staff.hammers.StaffTripleShotTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffJumpSpecialTrait": {
+   "fit": 4,
+   "why": "@build.Staff.hammers.StaffJumpSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffOneWayAttackTrait": {
+   "fit": 3,
+   "why": "@build.Staff.hammers.StaffOneWayAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffDoubleAttackTrait": {
+   "fit": 2,
+   "why": "@build.Staff.hammers.StaffDoubleAttackTrait.why",
+   "slot": "Melee"
+  },
+  "StaffSecondStageTrait": {
+   "fit": 2,
+   "why": "@build.Staff.hammers.StaffSecondStageTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffFastSpecialTrait": {
+   "fit": 2,
+   "why": "@build.Staff.hammers.StaffFastSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "StaffAttackRecoveryTrait": {
+   "fit": 2,
+   "why": "@build.Staff.hammers.StaffAttackRecoveryTrait.why",
+   "slot": "Melee"
+  },
+  "StaffDashAttackTrait": {
+   "fit": 2,
+   "why": "@build.Staff.hammers.StaffDashAttackTrait.why",
+   "slot": "Melee"
+  }
+ },
+ "plan": {
+  "style": "@build.Staff.plan.style",
+  "start": "@build.Staff.plan.start",
+  "tip": "@build.Staff.plan.tip"
+ }
+}

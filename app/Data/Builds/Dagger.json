@@ -1,0 +1,170 @@
+{
+ "id": "Dagger",
+ "name": "@build.Dagger.name",
+ "weapon": "WeaponDagger",
+ "aspects": [
+  "DummyWeaponDagger",
+  "DaggerBackstabAspect"
+ ],
+ "slots": {
+  "Melee": {
+   "name": "@build.Dagger.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Melee.picks.HeraWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Melee.picks.HestiaWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "DemeterWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Melee.picks.DemeterWeaponBoon.why"
+    },
+    "HephaestusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Melee.picks.HephaestusWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.Dagger.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "HephaestusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Secondary.picks.AresSpecialBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.Dagger.slots.Ranged.name",
+   "weight": 2,
+   "picks": {
+    "HeraCastBoon": {
+     "fit": 3,
+     "why": "@build.Dagger.slots.Ranged.picks.HeraCastBoon.why"
+    },
+    "PoseidonCastBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Ranged.picks.PoseidonCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "DemeterCastBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "AphroditeCastBoon": {
+     "fit": 1,
+     "why": "@build.Dagger.slots.Ranged.picks.AphroditeCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.Dagger.slots.Mana.name",
+   "weight": 2,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "AphroditeManaBoon": {
+     "fit": 2,
+     "why": "@build.Dagger.slots.Mana.picks.AphroditeManaBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "FocusLightningBoon": {
+   "score": 33,
+   "why": "@build.Dagger.supports.FocusLightningBoon.why"
+  },
+  "DoubleStrikeChanceBoon": {
+   "score": 31,
+   "why": "@build.Dagger.supports.DoubleStrikeChanceBoon.why"
+  },
+  "ApolloBlindBoon": {
+   "score": 29,
+   "why": "@build.Dagger.supports.ApolloBlindBoon.why"
+  },
+  "FocusRawDamageBoon": {
+   "score": 30,
+   "why": "@build.Dagger.supports.FocusRawDamageBoon.why"
+  },
+  "ReboundingSparkBoon": {
+   "score": 35,
+   "why": "@build.Dagger.supports.ReboundingSparkBoon.why"
+  }
+ },
+ "hammers": {
+  "DaggerDashAttackTripleTrait": {
+   "fit": 5,
+   "why": "@build.Dagger.hammers.DaggerDashAttackTripleTrait.why",
+   "slot": "Melee"
+  },
+  "DaggerFinalHitTrait": {
+   "fit": 5,
+   "why": "@build.Dagger.hammers.DaggerFinalHitTrait.why",
+   "slot": "Melee"
+  },
+  "DaggerSpecialReturnTrait": {
+   "fit": 4,
+   "why": "@build.Dagger.hammers.DaggerSpecialReturnTrait.why",
+   "slot": "Secondary"
+  },
+  "DaggerAttackFinisherTrait": {
+   "fit": 3,
+   "why": "@build.Dagger.hammers.DaggerAttackFinisherTrait.why",
+   "slot": "Melee"
+  },
+  "DaggerSpecialJumpTrait": {
+   "avoid": true,
+   "why": "@build.Dagger.hammers.DaggerSpecialJumpTrait.why",
+   "slot": "Secondary"
+  }
+ },
+ "plan": {
+  "style": "@build.Dagger.plan.style",
+  "start": "@build.Dagger.plan.start",
+  "tip": "@build.Dagger.plan.tip"
+ }
+}

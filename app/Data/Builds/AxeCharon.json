@@ -1,0 +1,327 @@
+{
+ "id": "AxeCharon",
+ "name": "@build.AxeCharon.name",
+ "weapon": "-",
+ "aspects": [
+  "AxeArmCastAspect"
+ ],
+ "plan": {
+  "style": "@build.AxeCharon.plan.style",
+  "start": "@build.AxeCharon.plan.start",
+  "tip": "@build.AxeCharon.plan.tip"
+ },
+ "slots": {
+  "Ranged": {
+   "name": "@build.AxeCharon.slots.Ranged.name",
+   "weight": 4,
+   "picks": {
+    "PoseidonCastBoon": {
+     "fit": 3,
+     "why": "@build.AxeCharon.slots.Ranged.picks.PoseidonCastBoon.why"
+    },
+    "DemeterCastBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "AresCastBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Ranged.picks.AresCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.AxeCharon.slots.Mana.name",
+   "weight": 4,
+   "picks": {
+    "ApolloManaBoon": {
+     "fit": 3,
+     "why": "@build.AxeCharon.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "HeraManaBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Mana.picks.ZeusManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Mana.picks.PoseidonManaBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.AxeCharon.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "HeraSpecialBoon": {
+     "fit": 3,
+     "why": "@build.AxeCharon.slots.Secondary.picks.HeraSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 3,
+     "why": "@build.AxeCharon.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "ApolloSpecialBoon": {
+     "fit": 3,
+     "why": "@build.AxeCharon.slots.Secondary.picks.ApolloSpecialBoon.why"
+    },
+    "AphroditeSpecialBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Secondary.picks.AphroditeSpecialBoon.why"
+    }
+   }
+  },
+  "Melee": {
+   "name": "@build.AxeCharon.slots.Melee.name",
+   "weight": 1,
+   "picks": {
+    "AresWeaponBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 2,
+     "why": "@build.AxeCharon.slots.Melee.picks.ApolloWeaponBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "HadesManaUrnBoon": {
+   "score": 32,
+   "why": "@build.AxeCharon.supports.HadesManaUrnBoon.why"
+  },
+  "PoseidonExCastBoon": {
+   "score": 37,
+   "why": "@build.AxeCharon.supports.PoseidonExCastBoon.why"
+  },
+  "AresExCastBoon": {
+   "score": 34,
+   "why": "@build.AxeCharon.supports.AresExCastBoon.why"
+  },
+  "ApolloExCastBoon": {
+   "score": 34,
+   "why": "@build.AxeCharon.supports.ApolloExCastBoon.why"
+  },
+  "ApolloCastAreaBoon": {
+   "score": 33,
+   "why": "@build.AxeCharon.supports.ApolloCastAreaBoon.why"
+  },
+  "CastAttachBoon": {
+   "score": 33,
+   "why": "@build.AxeCharon.supports.CastAttachBoon.why"
+  },
+  "SelfCastBoon": {
+   "score": 33,
+   "why": "@build.AxeCharon.supports.SelfCastBoon.why"
+  },
+  "HermesSpecialBoon": {
+   "score": 34,
+   "why": "@build.AxeCharon.supports.HermesSpecialBoon.why"
+  },
+  "HermesWeaponBoon": {
+   "score": 28,
+   "why": "@build.AxeCharon.supports.HermesWeaponBoon.why"
+  },
+  "CastAnywhereBoon": {
+   "score": 29,
+   "why": "@build.AxeCharon.supports.CastAnywhereBoon.why"
+  },
+  "CastProjectileBoon": {
+   "score": 29,
+   "why": "@build.AxeCharon.supports.CastProjectileBoon.why"
+  },
+  "WeaponUpgradeBoon": {
+   "score": 30,
+   "why": "@build.AxeCharon.supports.WeaponUpgradeBoon.why"
+  },
+  "HermesCastDiscountBoon": {
+   "score": 18,
+   "why": "@build.AxeCharon.supports.HermesCastDiscountBoon.why",
+   "guess": true
+  }
+ },
+ "hammers": {
+  "AxeChargedSpecialTrait": {
+   "fit": 5,
+   "why": "@build.AxeCharon.hammers.AxeChargedSpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "AxeSecondStageTrait": {
+   "fit": 4,
+   "why": "@build.AxeCharon.hammers.AxeSecondStageTrait.why",
+   "slot": "Secondary"
+  },
+  "AxeArmorTrait": {
+   "fit": 3,
+   "why": "@build.AxeCharon.hammers.AxeArmorTrait.why",
+   "slot": "Secondary"
+  },
+  "AxeBlockEmpowerTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeBlockEmpowerTrait.why"
+  },
+  "AxeDashAttackTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeDashAttackTrait.why"
+  },
+  "AxeAttackRecoveryTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeAttackRecoveryTrait.why"
+  },
+  "AxeRangedWhirlwindTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeRangedWhirlwindTrait.why"
+  },
+  "AxeFreeSpinTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeFreeSpinTrait.why"
+  },
+  "AxeSpinSpeedTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeSpinSpeedTrait.why"
+  },
+  "AxeSturdyTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeSturdyTrait.why"
+  },
+  "AxeMassiveThirdStrikeTrait": {
+   "fit": 1,
+   "why": "@build.AxeCharon.hammers.AxeMassiveThirdStrikeTrait.why"
+  },
+  "AxeThirdStrikeTrait": {
+   "avoid": true,
+   "why": "@build.AxeCharon.hammers.AxeThirdStrikeTrait.why"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-charon-build-hades-2/",
+    "date": "@build.AxeCharon.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "PoseidonCastBoon": [
+    0
+   ],
+   "DemeterCastBoon": [
+    1
+   ],
+   "ApolloManaBoon": [
+    0,
+    2
+   ],
+   "HeraManaBoon": [
+    0
+   ],
+   "ZeusManaBoon": [
+    0
+   ],
+   "PoseidonManaBoon": [
+    0
+   ],
+   "HeraSpecialBoon": [
+    0
+   ],
+   "AresSpecialBoon": [
+    0
+   ],
+   "ApolloSpecialBoon": [
+    0
+   ],
+   "AphroditeSpecialBoon": [
+    0,
+    1
+   ],
+   "AresWeaponBoon": [
+    1
+   ],
+   "PoseidonExCastBoon": [
+    0,
+    2
+   ],
+   "AresExCastBoon": [
+    0,
+    2
+   ],
+   "ApolloExCastBoon": [
+    0,
+    2
+   ],
+   "ApolloCastAreaBoon": [
+    0
+   ],
+   "CastAttachBoon": [
+    0
+   ],
+   "SelfCastBoon": [
+    0
+   ],
+   "HermesSpecialBoon": [
+    1
+   ],
+   "HermesWeaponBoon": [
+    0,
+    1
+   ],
+   "CastAnywhereBoon": [
+    0
+   ],
+   "CastProjectileBoon": [
+    0
+   ],
+   "WeaponUpgradeBoon": [
+    2
+   ],
+   "AxeChargedSpecialTrait": [
+    0,
+    1
+   ],
+   "AxeSecondStageTrait": [
+    0,
+    1
+   ],
+   "AxeArmorTrait": [
+    0
+   ]
+  },
+  "split": {}
+ },
+ "goals": [
+  {
+   "god": "Poseidon",
+   "id": "PoseidonExCastBoon",
+   "why": "@build.AxeCharon.goals.PoseidonExCastBoon.why"
+  },
+  {
+   "god": "Apollo",
+   "id": "ApolloExCastBoon",
+   "why": "@build.AxeCharon.goals.ApolloExCastBoon.why"
+  }
+ ],
+ "keepsakes": [
+  {
+   "kind": "Speed",
+   "id": "TimedBuffKeepsake",
+   "why": "@build.AxeCharon.keepsakes.TimedBuffKeepsake.why"
+  }
+ ]
+}

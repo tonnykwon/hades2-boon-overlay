@@ -1,0 +1,145 @@
+{
+ "id": "Lob",
+ "name": "@build.Lob.name",
+ "weapon": "WeaponLob",
+ "aspects": [
+  "DummyWeaponLob",
+  "LobAmmoBoostAspect"
+ ],
+ "slots": {
+  "Melee": {
+   "name": "@build.Lob.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "AphroditeWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Melee.picks.AphroditeWeaponBoon.why"
+    },
+    "ApolloWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Melee.picks.ApolloWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Melee.picks.HeraWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "DemeterWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Melee.picks.DemeterWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.Lob.slots.Secondary.name",
+   "weight": 3,
+   "picks": {
+    "HephaestusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Secondary.picks.HephaestusSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Secondary.picks.ZeusSpecialBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.Lob.slots.Ranged.name",
+   "weight": 2,
+   "picks": {
+    "DemeterCastBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "HephaestusCastBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Ranged.picks.HephaestusCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "HestiaCastBoon": {
+     "fit": 1,
+     "why": "@build.Lob.slots.Ranged.picks.HestiaCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.Lob.slots.Mana.name",
+   "weight": 3,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 3,
+     "why": "@build.Lob.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 2,
+     "why": "@build.Lob.slots.Mana.picks.ApolloManaBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "DoubleStrikeChanceBoon": {
+   "score": 31,
+   "why": "@build.Lob.supports.DoubleStrikeChanceBoon.why"
+  },
+  "ApolloBlindBoon": {
+   "score": 29,
+   "why": "@build.Lob.supports.ApolloBlindBoon.why"
+  },
+  "MassiveDamageBoon": {
+   "score": 31,
+   "why": "@build.Lob.supports.MassiveDamageBoon.why",
+   "anyBoon": [
+    "HephaestusSpecialBoon",
+    "HephaestusWeaponBoon"
+   ]
+  }
+ },
+ "hammers": {
+  "LobPulseAmmoCollectTrait": {
+   "fit": 5,
+   "why": "@build.Lob.hammers.LobPulseAmmoCollectTrait.why"
+  },
+  "LobSpreadShotTrait": {
+   "fit": 4,
+   "why": "@build.Lob.hammers.LobSpreadShotTrait.why"
+  },
+  "LobAmmoMagnetismTrait": {
+   "fit": 4,
+   "why": "@build.Lob.hammers.LobAmmoMagnetismTrait.why"
+  },
+  "LobAmmoTrait": {
+   "fit": 3,
+   "why": "@build.Lob.hammers.LobAmmoTrait.why"
+  },
+  "LobPulseAmmoTrait": {
+   "fit": 3,
+   "why": "@build.Lob.hammers.LobPulseAmmoTrait.why"
+  },
+  "LobGrowthTrait": {
+   "fit": 3,
+   "why": "@build.Lob.hammers.LobGrowthTrait.why"
+  }
+ },
+ "plan": {
+  "style": "@build.Lob.plan.style",
+  "start": "@build.Lob.plan.start",
+  "tip": "@build.Lob.plan.tip"
+ }
+}

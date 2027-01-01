@@ -1,0 +1,122 @@
+{
+ "id": "Suit",
+ "name": "@build.Suit.name",
+ "weapon": "WeaponSuit",
+ "aspects": [
+  "DummyWeaponSuit",
+  "BaseSuitAspect"
+ ],
+ "slots": {
+  "Melee": {
+   "name": "@build.Suit.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "PoseidonWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Melee.picks.HestiaWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Melee.picks.HeraWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 2,
+     "why": "@build.Suit.slots.Melee.picks.AresWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.Suit.slots.Secondary.name",
+   "weight": 4,
+   "picks": {
+    "HeraSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Secondary.picks.HeraSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Secondary.picks.ZeusSpecialBoon.why"
+    },
+    "PoseidonSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Secondary.picks.PoseidonSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "HestiaSpecialBoon": {
+     "fit": 3,
+     "why": "@build.Suit.slots.Secondary.picks.HestiaSpecialBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [
+  {
+   "hammer": "SuitDashAttackTrait",
+   "slot": "Melee",
+   "weight": 5,
+   "picks": {
+    "PoseidonWeaponBoon": {
+     "fit": 4,
+     "why": "@build.Suit.pivots.SuitDashAttackTrait.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 4,
+     "why": "@build.Suit.pivots.SuitDashAttackTrait.Melee.picks.HestiaWeaponBoon.why"
+    }
+   }
+  }
+ ],
+ "supports": {
+  "FocusLightningBoon": {
+   "score": 33,
+   "why": "@build.Suit.supports.FocusLightningBoon.why"
+  }
+ },
+ "hammers": {
+  "SuitDashAttackTrait": {
+   "fit": 5,
+   "why": "@build.Suit.hammers.SuitDashAttackTrait.why",
+   "slot": "Melee"
+  },
+  "SuitSpecialJumpTrait": {
+   "fit": 5,
+   "why": "@build.Suit.hammers.SuitSpecialJumpTrait.why",
+   "slot": "Secondary"
+  },
+  "SuitSpecialConsecutiveHitTrait": {
+   "fit": 4,
+   "why": "@build.Suit.hammers.SuitSpecialConsecutiveHitTrait.why",
+   "slot": "Secondary"
+  },
+  "SuitAttackRangeTrait": {
+   "fit": 3,
+   "why": "@build.Suit.hammers.SuitAttackRangeTrait.why"
+  },
+  "SuitAttackSizeTrait": {
+   "fit": 3,
+   "why": "@build.Suit.hammers.SuitAttackSizeTrait.why",
+   "slot": "Melee"
+  },
+  "SuitSpecialAutoTrait": {
+   "fit": 3,
+   "why": "@build.Suit.hammers.SuitSpecialAutoTrait.why",
+   "slot": "Secondary"
+  }
+ },
+ "plan": {
+  "style": "@build.Suit.plan.style",
+  "start": "@build.Suit.plan.start",
+  "tip": "@build.Suit.plan.tip"
+ }
+}

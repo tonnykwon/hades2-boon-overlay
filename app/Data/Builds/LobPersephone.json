@@ -1,0 +1,381 @@
+{
+ "id": "LobPersephone",
+ "name": "@build.LobPersephone.name",
+ "weapon": "-",
+ "aspects": [
+  "LobImpulseAspect"
+ ],
+ "plan": {
+  "style": "@build.LobPersephone.plan.style",
+  "start": "@build.LobPersephone.plan.start",
+  "tip": "@build.LobPersephone.plan.tip"
+ },
+ "slots": {
+  "Melee": {
+   "name": "@build.LobPersephone.slots.Melee.name",
+   "weight": 4,
+   "picks": {
+    "HephaestusWeaponBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Melee.picks.HephaestusWeaponBoon.why"
+    },
+    "HestiaWeaponBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Melee.picks.HestiaWeaponBoon.why"
+    },
+    "PoseidonWeaponBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Melee.picks.PoseidonWeaponBoon.why"
+    },
+    "AresWeaponBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Melee.picks.AresWeaponBoon.why"
+    },
+    "ZeusWeaponBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Melee.picks.ZeusWeaponBoon.why"
+    },
+    "HeraWeaponBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Melee.picks.HeraWeaponBoon.why"
+    }
+   }
+  },
+  "Secondary": {
+   "name": "@build.LobPersephone.slots.Secondary.name",
+   "weight": 4,
+   "picks": {
+    "HeraSpecialBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Secondary.picks.HeraSpecialBoon.why"
+    },
+    "AphroditeSpecialBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Secondary.picks.AphroditeSpecialBoon.why"
+    },
+    "DemeterSpecialBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Secondary.picks.DemeterSpecialBoon.why"
+    },
+    "AresSpecialBoon": {
+     "fit": 1,
+     "why": "@build.LobPersephone.slots.Secondary.picks.AresSpecialBoon.why"
+    },
+    "ZeusSpecialBoon": {
+     "fit": 1,
+     "why": "@build.LobPersephone.slots.Secondary.picks.ZeusSpecialBoon.why"
+    }
+   }
+  },
+  "Ranged": {
+   "name": "@build.LobPersephone.slots.Ranged.name",
+   "weight": 2,
+   "picks": {
+    "HestiaCastBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Ranged.picks.HestiaCastBoon.why"
+    },
+    "PoseidonCastBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Ranged.picks.PoseidonCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "DemeterCastBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "ApolloCastBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Ranged.picks.ApolloCastBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@build.LobPersephone.slots.Mana.name",
+   "weight": 2,
+   "picks": {
+    "PoseidonManaBoon": {
+     "fit": 3,
+     "why": "@build.LobPersephone.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "HestiaManaBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Mana.picks.HestiaManaBoon.why"
+    },
+    "DemeterManaBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Mana.picks.DemeterManaBoon.why"
+    },
+    "AphroditeManaBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Mana.picks.AphroditeManaBoon.why"
+    },
+    "HeraManaBoon": {
+     "fit": 2,
+     "why": "@build.LobPersephone.slots.Mana.picks.HeraManaBoon.why"
+    }
+   }
+  }
+ },
+ "pivots": [],
+ "supports": {
+  "AutoRevengeBoon": {
+   "score": 35,
+   "why": "@build.LobPersephone.supports.AutoRevengeBoon.why"
+  },
+  "ApolloRetaliateBoon": {
+   "score": 33,
+   "why": "@build.LobPersephone.supports.ApolloRetaliateBoon.why"
+  },
+  "BoltRetaliateBoon": {
+   "score": 33,
+   "why": "@build.LobPersephone.supports.BoltRetaliateBoon.why"
+  },
+  "DoubleBoltBoon": {
+   "score": 33,
+   "why": "@build.LobPersephone.supports.DoubleBoltBoon.why"
+  },
+  "DamageSharePotencyBoon": {
+   "score": 32,
+   "why": "@build.LobPersephone.supports.DamageSharePotencyBoon.why"
+  },
+  "BurnRefreshBoon": {
+   "score": 32,
+   "why": "@build.LobPersephone.supports.BurnRefreshBoon.why"
+  },
+  "AntiArmorBoon": {
+   "score": 31,
+   "why": "@build.LobPersephone.supports.AntiArmorBoon.why"
+  },
+  "HermesWeaponBoon": {
+   "score": 31,
+   "why": "@build.LobPersephone.supports.HermesWeaponBoon.why"
+  },
+  "HermesSpecialBoon": {
+   "score": 32,
+   "why": "@build.LobPersephone.supports.HermesSpecialBoon.why"
+  },
+  "LowHealthLifestealBoon": {
+   "score": 30,
+   "why": "@build.LobPersephone.supports.LowHealthLifestealBoon.why"
+  },
+  "ApolloCastAreaBoon": {
+   "score": 30,
+   "why": "@build.LobPersephone.supports.ApolloCastAreaBoon.why"
+  },
+  "SpellTransformTrait": {
+   "score": 34,
+   "why": "@build.LobPersephone.supports.SpellTransformTrait.why"
+  }
+ },
+ "hammers": {
+  "LobInOutSpecialExTrait": {
+   "fit": 5,
+   "why": "@build.LobPersephone.hammers.LobInOutSpecialExTrait.why",
+   "slot": "Secondary"
+  },
+  "LobOneSideTrait": {
+   "fit": 4,
+   "why": "@build.LobPersephone.hammers.LobOneSideTrait.why",
+   "slot": "Secondary"
+  },
+  "LobSturdySpecialTrait": {
+   "fit": 4,
+   "why": "@build.LobPersephone.hammers.LobSturdySpecialTrait.why",
+   "slot": "Secondary"
+  },
+  "LobSpecialSpeedTrait": {
+   "fit": 4,
+   "why": "@build.LobPersephone.hammers.LobSpecialSpeedTrait.why",
+   "slot": "Secondary"
+  },
+  "LobPulseAmmoCollectTrait": {
+   "fit": 4,
+   "why": "@build.LobPersephone.hammers.LobPulseAmmoCollectTrait.why",
+   "slot": "Melee"
+  },
+  "LobSpreadShotTrait": {
+   "fit": 3,
+   "why": "@build.LobPersephone.hammers.LobSpreadShotTrait.why",
+   "slot": "Melee"
+  },
+  "LobAmmoMagnetismTrait": {
+   "fit": 3,
+   "why": "@build.LobPersephone.hammers.LobAmmoMagnetismTrait.why"
+  },
+  "LobAmmoTrait": {
+   "fit": 3,
+   "why": "@build.LobPersephone.hammers.LobAmmoTrait.why",
+   "slot": "Melee"
+  },
+  "LobPulseAmmoTrait": {
+   "fit": 2,
+   "why": "@build.LobPersephone.hammers.LobPulseAmmoTrait.why",
+   "slot": "Melee"
+  },
+  "LobStraightShotTrait": {
+   "fit": 2,
+   "why": "@build.LobPersephone.hammers.LobStraightShotTrait.why",
+   "slot": "Melee"
+  },
+  "LobGrowthTrait": {
+   "fit": 2,
+   "why": "@build.LobPersephone.hammers.LobGrowthTrait.why",
+   "slot": "Melee"
+  },
+  "LobRushArmorTrait": {
+   "fit": 2,
+   "why": "@build.LobPersephone.hammers.LobRushArmorTrait.why",
+   "slot": "Secondary"
+  }
+ },
+ "guides": {
+  "sources": [
+   {
+    "name": "Lee Reamsnyder",
+    "url": "https://www.leereamsnyder.com/hades-2-build-guide",
+    "date": "2026-11-10",
+    "weight": 1
+   },
+   {
+    "name": "Fextralife",
+    "url": "https://hades2.wiki.fextralife.com/Builds",
+    "date": "2026-09-10",
+    "weight": 1
+   },
+   {
+    "name": "RogueRanker",
+    "url": "https://rogueranker.com/aspect-of-persephone-build-hades-2/",
+    "date": "@build.LobPersephone.guides.sources.RogueRanker.date",
+    "weight": 0.5
+   }
+  ],
+  "votes": {
+   "HephaestusWeaponBoon": [
+    0,
+    2
+   ],
+   "HestiaWeaponBoon": [
+    0
+   ],
+   "PoseidonWeaponBoon": [
+    0
+   ],
+   "AresWeaponBoon": [
+    0
+   ],
+   "ZeusWeaponBoon": [
+    0
+   ],
+   "HeraWeaponBoon": [
+    1
+   ],
+   "HeraSpecialBoon": [
+    0
+   ],
+   "AphroditeSpecialBoon": [
+    0
+   ],
+   "DemeterSpecialBoon": [
+    0
+   ],
+   "AresSpecialBoon": [
+    1
+   ],
+   "ZeusSpecialBoon": [
+    2
+   ],
+   "HestiaCastBoon": [
+    0,
+    1
+   ],
+   "PoseidonCastBoon": [
+    0
+   ],
+   "ZeusCastBoon": [
+    0
+   ],
+   "DemeterCastBoon": [
+    0
+   ],
+   "ApolloCastBoon": [
+    0
+   ],
+   "PoseidonManaBoon": [
+    0
+   ],
+   "HestiaManaBoon": [
+    0
+   ],
+   "DemeterManaBoon": [
+    0
+   ],
+   "AphroditeManaBoon": [
+    1
+   ],
+   "AutoRevengeBoon": [
+    0
+   ],
+   "ApolloRetaliateBoon": [
+    0
+   ],
+   "BoltRetaliateBoon": [
+    0
+   ],
+   "DoubleBoltBoon": [
+    0
+   ],
+   "DamageSharePotencyBoon": [
+    1
+   ],
+   "BurnRefreshBoon": [
+    1
+   ],
+   "AntiArmorBoon": [
+    1
+   ],
+   "HermesWeaponBoon": [
+    1
+   ],
+   "HermesSpecialBoon": [
+    1
+   ],
+   "LowHealthLifestealBoon": [
+    1
+   ],
+   "ApolloCastAreaBoon": [
+    1
+   ],
+   "SpellTransformTrait": [
+    1
+   ],
+   "LobInOutSpecialExTrait": [
+    0,
+    1
+   ],
+   "LobOneSideTrait": [
+    0,
+    1
+   ],
+   "LobSturdySpecialTrait": [
+    0
+   ],
+   "LobSpecialSpeedTrait": [
+    0
+   ],
+   "LobPulseAmmoCollectTrait": [
+    0
+   ],
+   "LobSpreadShotTrait": [
+    0
+   ],
+   "LobAmmoMagnetismTrait": [
+    2
+   ]
+  },
+  "split": {}
+ }
+}

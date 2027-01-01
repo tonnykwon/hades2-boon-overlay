@@ -1,0 +1,1780 @@
+{
+ "source": "@shared.source",
+ "slots": {
+  "Ranged": {
+   "name": "@shared.slots.Ranged.name",
+   "weight": 2,
+   "picks": {
+    "DemeterCastBoon": {
+     "fit": 3,
+     "why": "@shared.slots.Ranged.picks.DemeterCastBoon.why"
+    },
+    "AphroditeCastBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Ranged.picks.AphroditeCastBoon.why"
+    },
+    "ZeusCastBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Ranged.picks.ZeusCastBoon.why"
+    },
+    "HestiaCastBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Ranged.picks.HestiaCastBoon.why"
+    }
+   }
+  },
+  "Rush": {
+   "name": "@shared.slots.Rush.name",
+   "weight": 2,
+   "picks": {
+    "ApolloSprintBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Rush.picks.ApolloSprintBoon.why"
+    },
+    "DemeterSprintBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Rush.picks.DemeterSprintBoon.why"
+    }
+   }
+  },
+  "Mana": {
+   "name": "@shared.slots.Mana.name",
+   "weight": 3,
+   "picks": {
+    "HeraManaBoon": {
+     "fit": 3,
+     "why": "@shared.slots.Mana.picks.HeraManaBoon.why"
+    },
+    "ApolloManaBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Mana.picks.ApolloManaBoon.why"
+    },
+    "AphroditeManaBoon": {
+     "fit": 2,
+     "why": "@shared.slots.Mana.picks.AphroditeManaBoon.why"
+    },
+    "PoseidonManaBoon": {
+     "fit": 1,
+     "why": "@shared.slots.Mana.picks.PoseidonManaBoon.why"
+    },
+    "HestiaManaBoon": {
+     "fit": 1,
+     "why": "@shared.slots.Mana.picks.HestiaManaBoon.why"
+    },
+    "ZeusManaBoon": {
+     "fit": 1,
+     "why": "@shared.slots.Mana.picks.ZeusManaBoon.why"
+    }
+   }
+  }
+ },
+ "supports": {
+  "CastNovaBoon": {
+   "score": 28,
+   "why": "@shared.supports.CastNovaBoon.why"
+  },
+  "BurnExplodeBoon": {
+   "score": 28,
+   "why": "@shared.supports.BurnExplodeBoon.why"
+  },
+  "AresStatusDoubleDamageBoon": {
+   "score": 32,
+   "why": "@shared.supports.AresStatusDoubleDamageBoon.why",
+   "anyBoon": [
+    "AresWeaponBoon",
+    "AresSpecialBoon"
+   ]
+  },
+  "SlowProjectileBoon": {
+   "score": 28,
+   "why": "@shared.supports.SlowProjectileBoon.why"
+  },
+  "ElementalRarityUpgradeBoon": {
+   "score": 28,
+   "why": "@shared.supports.ElementalRarityUpgradeBoon.why"
+  },
+  "DeathDefianceRefillBoon": {
+   "score": 34,
+   "why": "@shared.supports.DeathDefianceRefillBoon.why"
+  },
+  "EncounterStartDefenseBuffBoon": {
+   "score": 28,
+   "why": "@shared.supports.EncounterStartDefenseBuffBoon.why"
+  },
+  "ArmorBoon": {
+   "score": 28,
+   "why": "@shared.supports.ArmorBoon.why"
+  },
+  "ReserveManaHitShieldBoon": {
+   "score": 28,
+   "why": "@shared.supports.ReserveManaHitShieldBoon.why"
+  },
+  "ElementalBaseDamageBoon": {
+   "score": 29,
+   "why": "@shared.supports.ElementalBaseDamageBoon.why"
+  },
+  "HealthRewardBonusBoon": {
+   "score": 27,
+   "why": "@shared.supports.HealthRewardBonusBoon.why"
+  },
+  "ManaToHealthBoon": {
+   "score": 27,
+   "why": "@shared.supports.ManaToHealthBoon.why"
+  },
+  "LuckyBoon": {
+   "score": 27,
+   "why": "@shared.supports.LuckyBoon.why"
+  },
+  "RestockBoon": {
+   "score": 27,
+   "why": "@shared.supports.RestockBoon.why"
+  },
+  "HermesCastDiscountBoon": {
+   "score": 27,
+   "why": "@shared.supports.HermesCastDiscountBoon.why"
+  },
+  "SprintShieldBoon": {
+   "score": 28,
+   "why": "@shared.supports.SprintShieldBoon.why"
+  },
+  "InsideCastCritBoon": {
+   "score": 30,
+   "why": "@shared.supports.InsideCastCritBoon.why"
+  },
+  "FocusCritBoon": {
+   "score": 30,
+   "why": "@shared.supports.FocusCritBoon.why"
+  },
+  "DashOmegaBuffBoon": {
+   "score": 28,
+   "why": "@shared.supports.DashOmegaBuffBoon.why"
+  },
+  "ElementalDodgeBoon": {
+   "score": 27,
+   "why": "@shared.supports.ElementalDodgeBoon.why"
+  },
+  "BurnArmorBoon": {
+   "score": 27,
+   "why": "@shared.supports.BurnArmorBoon.why"
+  },
+  "SprintEchoBoon": {
+   "score": 33,
+   "why": "@shared.supports.SprintEchoBoon.why",
+   "anyBoon": [
+    "ZeusWeaponBoon",
+    "ZeusSpecialBoon"
+   ]
+  },
+  "HighHealthOffenseBoon": {
+   "score": 20,
+   "why": "@shared.supports.HighHealthOffenseBoon.why",
+   "guess": true
+  },
+  "DoorHealToFullBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoorHealToFullBoon.why",
+   "guess": true
+  },
+  "WeakPotencyBoon": {
+   "score": 20,
+   "why": "@shared.supports.WeakPotencyBoon.why",
+   "guess": true
+  },
+  "WeakVulnerabilityBoon": {
+   "score": 20,
+   "why": "@shared.supports.WeakVulnerabilityBoon.why",
+   "guess": true
+  },
+  "ManaBurstBoon": {
+   "score": 20,
+   "why": "@shared.supports.ManaBurstBoon.why",
+   "guess": true
+  },
+  "FocusRawDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.FocusRawDamageBoon.why",
+   "guess": true
+  },
+  "RandomStatusBoon": {
+   "score": 20,
+   "why": "@shared.supports.RandomStatusBoon.why",
+   "guess": true
+  },
+  "CharmCrowdBoon": {
+   "score": 20,
+   "why": "@shared.supports.CharmCrowdBoon.why",
+   "guess": true
+  },
+  "AllCloseBoon": {
+   "score": 25,
+   "why": "@shared.supports.AllCloseBoon.why",
+   "guess": true
+  },
+  "MaxHealthDamageBoon": {
+   "score": 25,
+   "why": "@shared.supports.MaxHealthDamageBoon.why",
+   "guess": true
+  },
+  "ManaBurstCountBoon": {
+   "score": 25,
+   "why": "@shared.supports.ManaBurstCountBoon.why",
+   "guess": true
+  },
+  "BurnRefreshBoon": {
+   "score": 25,
+   "why": "@shared.supports.BurnRefreshBoon.why",
+   "guess": true
+  },
+  "SlamManaBurstBoon": {
+   "score": 25,
+   "why": "@shared.supports.SlamManaBurstBoon.why",
+   "guess": true
+  },
+  "BloodManaBurstBoon": {
+   "score": 20,
+   "why": "@shared.supports.BloodManaBurstBoon.why",
+   "guess": true
+  },
+  "ApolloRetaliateBoon": {
+   "score": 12,
+   "why": "@shared.supports.ApolloRetaliateBoon.why",
+   "guess": true
+  },
+  "PerfectDamageBonusBoon": {
+   "score": 20,
+   "why": "@shared.supports.PerfectDamageBonusBoon.why",
+   "guess": true
+  },
+  "BlindChanceBoon": {
+   "score": 20,
+   "why": "@shared.supports.BlindChanceBoon.why",
+   "guess": true
+  },
+  "ApolloBlindBoon": {
+   "score": 20,
+   "why": "@shared.supports.ApolloBlindBoon.why",
+   "guess": true
+  },
+  "ApolloCastAreaBoon": {
+   "score": 20,
+   "why": "@shared.supports.ApolloCastAreaBoon.why",
+   "guess": true
+  },
+  "DoubleStrikeChanceBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoubleStrikeChanceBoon.why",
+   "guess": true
+  },
+  "ElementalRallyBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalRallyBoon.why",
+   "guess": true
+  },
+  "DoubleExManaBoon": {
+   "score": 25,
+   "why": "@shared.supports.DoubleExManaBoon.why",
+   "guess": true
+  },
+  "RaiseDeadBoon": {
+   "score": 20,
+   "why": "@shared.supports.RaiseDeadBoon.why",
+   "guess": true
+  },
+  "PoseidonSplashSprintBoon": {
+   "score": 20,
+   "why": "@shared.supports.PoseidonSplashSprintBoon.why",
+   "guess": true
+  },
+  "StormSpawnBoon": {
+   "score": 20,
+   "why": "@shared.supports.StormSpawnBoon.why",
+   "guess": true
+  },
+  "CoverRegenerationBoon": {
+   "score": 20,
+   "why": "@shared.supports.CoverRegenerationBoon.why",
+   "guess": true
+  },
+  "BlindClearBoon": {
+   "score": 20,
+   "why": "@shared.supports.BlindClearBoon.why",
+   "guess": true
+  },
+  "DoubleSwordBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoubleSwordBoon.why",
+   "guess": true
+  },
+  "RendBloodDropBoon": {
+   "score": 20,
+   "why": "@shared.supports.RendBloodDropBoon.why",
+   "guess": true
+  },
+  "BloodDropRevengeBoon": {
+   "score": 12,
+   "why": "@shared.supports.BloodDropRevengeBoon.why",
+   "guess": true
+  },
+  "MissingHealthCritBoon": {
+   "score": 12,
+   "why": "@shared.supports.MissingHealthCritBoon.why",
+   "guess": true
+  },
+  "LowHealthLifestealBoon": {
+   "score": 12,
+   "why": "@shared.supports.LowHealthLifestealBoon.why",
+   "guess": true
+  },
+  "OmegaDelayedDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.OmegaDelayedDamageBoon.why",
+   "guess": true
+  },
+  "ElementalOlympianDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalOlympianDamageBoon.why",
+   "guess": true
+  },
+  "DoubleBloodDropBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoubleBloodDropBoon.why",
+   "guess": true
+  },
+  "SelfCastBoon": {
+   "score": 25,
+   "why": "@shared.supports.SelfCastBoon.why",
+   "guess": true
+  },
+  "AutoRevengeBoon": {
+   "score": 20,
+   "why": "@shared.supports.AutoRevengeBoon.why",
+   "guess": true
+  },
+  "BloodRetentionBoon": {
+   "score": 20,
+   "why": "@shared.supports.BloodRetentionBoon.why",
+   "guess": true
+  },
+  "RapidSwordBoon": {
+   "score": 25,
+   "why": "@shared.supports.RapidSwordBoon.why",
+   "guess": true
+  },
+  "DoubleSplashBoon": {
+   "score": 25,
+   "why": "@shared.supports.DoubleSplashBoon.why",
+   "guess": true
+  },
+  "FireballRendBoon": {
+   "score": 20,
+   "why": "@shared.supports.FireballRendBoon.why",
+   "guess": true
+  },
+  "PlantHealthBoon": {
+   "score": 12,
+   "why": "@shared.supports.PlantHealthBoon.why",
+   "guess": true
+  },
+  "BoonGrowthBoon": {
+   "score": 20,
+   "why": "@shared.supports.BoonGrowthBoon.why",
+   "guess": true
+  },
+  "SlowExAttackBoon": {
+   "score": 20,
+   "why": "@shared.supports.SlowExAttackBoon.why",
+   "guess": true
+  },
+  "CastAttachBoon": {
+   "score": 20,
+   "why": "@shared.supports.CastAttachBoon.why",
+   "guess": true
+  },
+  "RootDurationBoon": {
+   "score": 20,
+   "why": "@shared.supports.RootDurationBoon.why",
+   "guess": true
+  },
+  "ElementalDamageCapBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalDamageCapBoon.why",
+   "guess": true
+  },
+  "InstantRootKill": {
+   "score": 25,
+   "why": "@shared.supports.InstantRootKill.why",
+   "guess": true
+  },
+  "RootStrikeBoon": {
+   "score": 25,
+   "why": "@shared.supports.RootStrikeBoon.why",
+   "guess": true
+  },
+  "KeepsakeLevelBoon": {
+   "score": 12,
+   "why": "@shared.supports.KeepsakeLevelBoon.why",
+   "guess": true
+  },
+  "GoodStuffBoon": {
+   "score": 25,
+   "why": "@shared.supports.GoodStuffBoon.why",
+   "guess": true
+  },
+  "BurnConsumeBoon": {
+   "score": 20,
+   "why": "@shared.supports.BurnConsumeBoon.why",
+   "guess": true
+  },
+  "ClearRootBoon": {
+   "score": 20,
+   "why": "@shared.supports.ClearRootBoon.why",
+   "guess": true
+  },
+  "MassiveDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.MassiveDamageBoon.why",
+   "guess": true
+  },
+  "AntiArmorBoon": {
+   "score": 20,
+   "why": "@shared.supports.AntiArmorBoon.why",
+   "guess": true
+  },
+  "HeavyArmorBoon": {
+   "score": 20,
+   "why": "@shared.supports.HeavyArmorBoon.why",
+   "guess": true
+  },
+  "MassiveKnockupBoon": {
+   "score": 20,
+   "why": "@shared.supports.MassiveKnockupBoon.why",
+   "guess": true
+  },
+  "ElementalDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalDamageBoon.why",
+   "guess": true
+  },
+  "WeaponUpgradeBoon": {
+   "score": 25,
+   "why": "@shared.supports.WeaponUpgradeBoon.why",
+   "guess": true
+  },
+  "ManaShieldBoon": {
+   "score": 20,
+   "why": "@shared.supports.ManaShieldBoon.why",
+   "guess": true
+  },
+  "ReboundingSparkBoon": {
+   "score": 20,
+   "why": "@shared.supports.ReboundingSparkBoon.why",
+   "guess": true
+  },
+  "MassiveCastBoon": {
+   "score": 25,
+   "why": "@shared.supports.MassiveCastBoon.why",
+   "guess": true
+  },
+  "DoubleMassiveAttackBoon": {
+   "score": 25,
+   "why": "@shared.supports.DoubleMassiveAttackBoon.why",
+   "guess": true
+  },
+  "DamageShareRetaliateBoon": {
+   "score": 20,
+   "why": "@shared.supports.DamageShareRetaliateBoon.why",
+   "guess": true
+  },
+  "LinkedDeathDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.LinkedDeathDamageBoon.why",
+   "guess": true
+  },
+  "BoonDecayBoon": {
+   "score": 20,
+   "why": "@shared.supports.BoonDecayBoon.why",
+   "guess": true
+  },
+  "DamageSharePotencyBoon": {
+   "score": 20,
+   "why": "@shared.supports.DamageSharePotencyBoon.why",
+   "guess": true
+  },
+  "SpawnCastDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.SpawnCastDamageBoon.why",
+   "guess": true
+  },
+  "CommonGlobalDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.CommonGlobalDamageBoon.why",
+   "guess": true
+  },
+  "OmegaHeraProjectileBoon": {
+   "score": 20,
+   "why": "@shared.supports.OmegaHeraProjectileBoon.why",
+   "guess": true
+  },
+  "AllElementalBoon": {
+   "score": 25,
+   "why": "@shared.supports.AllElementalBoon.why",
+   "guess": true
+  },
+  "SuperSacrificeBoonHera": {
+   "score": 20,
+   "why": "@shared.supports.SuperSacrificeBoonHera.why",
+   "loses": "Zeus",
+   "guess": true
+  },
+  "SuperSacrificeBoonZeus": {
+   "score": 20,
+   "why": "@shared.supports.SuperSacrificeBoonZeus.why",
+   "loses": "Hera",
+   "guess": true
+  },
+  "MoneyDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.MoneyDamageBoon.why",
+   "guess": true
+  },
+  "ManaRestoreDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.ManaRestoreDamageBoon.why",
+   "guess": true
+  },
+  "OmegaZeroBurnBoon": {
+   "score": 20,
+   "why": "@shared.supports.OmegaZeroBurnBoon.why",
+   "guess": true
+  },
+  "CastProjectileBoon": {
+   "score": 20,
+   "why": "@shared.supports.CastProjectileBoon.why",
+   "guess": true
+  },
+  "FireballManaSpecialBoon": {
+   "score": 20,
+   "why": "@shared.supports.FireballManaSpecialBoon.why",
+   "guess": true
+  },
+  "BurnStackBoon": {
+   "score": 20,
+   "why": "@shared.supports.BurnStackBoon.why",
+   "guess": true
+  },
+  "AloneDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.AloneDamageBoon.why",
+   "guess": true
+  },
+  "BurnSprintBoon": {
+   "score": 20,
+   "why": "@shared.supports.BurnSprintBoon.why",
+   "guess": true
+  },
+  "EchoBurnBoon": {
+   "score": 20,
+   "why": "@shared.supports.EchoBurnBoon.why",
+   "guess": true
+  },
+  "SteamBoon": {
+   "score": 20,
+   "why": "@shared.supports.SteamBoon.why",
+   "guess": true
+  },
+  "EncounterStartOffenseBuffBoon": {
+   "score": 20,
+   "why": "@shared.supports.EncounterStartOffenseBuffBoon.why",
+   "guess": true
+  },
+  "RoomRewardBonusBoon": {
+   "score": 12,
+   "why": "@shared.supports.RoomRewardBonusBoon.why",
+   "guess": true
+  },
+  "FocusDamageShaveBoon": {
+   "score": 20,
+   "why": "@shared.supports.FocusDamageShaveBoon.why",
+   "guess": true
+  },
+  "DoubleRewardBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoubleRewardBoon.why",
+   "guess": true
+  },
+  "PoseidonStatusBoon": {
+   "score": 20,
+   "why": "@shared.supports.PoseidonStatusBoon.why",
+   "guess": true
+  },
+  "OmegaPoseidonProjectileBoon": {
+   "score": 20,
+   "why": "@shared.supports.OmegaPoseidonProjectileBoon.why",
+   "guess": true
+  },
+  "ElementalHealthBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalHealthBoon.why",
+   "guess": true
+  },
+  "AmplifyConeBoon": {
+   "score": 25,
+   "why": "@shared.supports.AmplifyConeBoon.why",
+   "guess": true
+  },
+  "LightningVulnerabilityBoon": {
+   "score": 20,
+   "why": "@shared.supports.LightningVulnerabilityBoon.why",
+   "guess": true
+  },
+  "ZeusManaBoltBoon": {
+   "score": 20,
+   "why": "@shared.supports.ZeusManaBoltBoon.why",
+   "guess": true
+  },
+  "BoltRetaliateBoon": {
+   "score": 12,
+   "why": "@shared.supports.BoltRetaliateBoon.why",
+   "guess": true
+  },
+  "CastAnywhereBoon": {
+   "score": 20,
+   "why": "@shared.supports.CastAnywhereBoon.why",
+   "guess": true
+  },
+  "FocusLightningBoon": {
+   "score": 20,
+   "why": "@shared.supports.FocusLightningBoon.why",
+   "guess": true
+  },
+  "DoubleBoltBoon": {
+   "score": 20,
+   "why": "@shared.supports.DoubleBoltBoon.why",
+   "guess": true
+  },
+  "EchoExpirationBoon": {
+   "score": 20,
+   "why": "@shared.supports.EchoExpirationBoon.why",
+   "guess": true
+  },
+  "LightningDebuffGeneratorBoon": {
+   "score": 20,
+   "why": "@shared.supports.LightningDebuffGeneratorBoon.why",
+   "guess": true
+  },
+  "ElementalDamageFloorBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalDamageFloorBoon.why",
+   "guess": true
+  },
+  "SpawnKillBoon": {
+   "score": 25,
+   "why": "@shared.supports.SpawnKillBoon.why",
+   "guess": true
+  },
+  "ApolloSecondStageCastBoon": {
+   "score": 25,
+   "why": "@shared.supports.ApolloSecondStageCastBoon.why",
+   "guess": true
+  },
+  "SorcerySpeedBoon": {
+   "score": 20,
+   "why": "@shared.supports.SorcerySpeedBoon.why",
+   "guess": true
+  },
+  "DodgeChanceBoon": {
+   "score": 25,
+   "why": "@shared.supports.DodgeChanceBoon.why",
+   "guess": true
+  },
+  "MoneyMultiplierBoon": {
+   "score": 20,
+   "why": "@shared.supports.MoneyMultiplierBoon.why",
+   "guess": true
+  },
+  "TimedKillBuffBoon": {
+   "score": 20,
+   "why": "@shared.supports.TimedKillBuffBoon.why",
+   "guess": true
+  },
+  "ElementalUnifiedBoon": {
+   "score": 20,
+   "why": "@shared.supports.ElementalUnifiedBoon.why",
+   "guess": true
+  },
+  "TimeStopLastStandBoon": {
+   "score": 20,
+   "why": "@shared.supports.TimeStopLastStandBoon.why",
+   "guess": true
+  },
+  "SupportingFireBoon": {
+   "score": 25,
+   "why": "@shared.supports.SupportingFireBoon.why",
+   "guess": true
+  },
+  "CritBonusBoon": {
+   "score": 25,
+   "why": "@shared.supports.CritBonusBoon.why",
+   "guess": true
+  },
+  "HighHealthCritBoon": {
+   "score": 20,
+   "why": "@shared.supports.HighHealthCritBoon.why",
+   "guess": true
+  },
+  "OmegaCastVolleyBoon": {
+   "score": 20,
+   "why": "@shared.supports.OmegaCastVolleyBoon.why",
+   "guess": true
+  },
+  "TimedCritVulnerabilityBoon": {
+   "score": 20,
+   "why": "@shared.supports.TimedCritVulnerabilityBoon.why",
+   "guess": true
+  },
+  "SorceryCritBoon": {
+   "score": 20,
+   "why": "@shared.supports.SorceryCritBoon.why",
+   "guess": true
+  },
+  "InvulnerabilityDashBoon": {
+   "score": 25,
+   "why": "@shared.supports.InvulnerabilityDashBoon.why",
+   "guess": true
+  },
+  "RetaliateInvulnerabilityBoon": {
+   "score": 20,
+   "why": "@shared.supports.RetaliateInvulnerabilityBoon.why",
+   "guess": true
+  },
+  "FocusLastStandBoon": {
+   "score": 25,
+   "why": "@shared.supports.FocusLastStandBoon.why",
+   "guess": true
+  },
+  "AthenaProjectileBoon": {
+   "score": 20,
+   "why": "@shared.supports.AthenaProjectileBoon.why",
+   "guess": true
+  },
+  "InvulnerabilityCastBoon": {
+   "score": 25,
+   "why": "@shared.supports.InvulnerabilityCastBoon.why",
+   "guess": true
+  },
+  "ManaSpearBoon": {
+   "score": 20,
+   "why": "@shared.supports.ManaSpearBoon.why",
+   "guess": true
+  },
+  "OlympianSpellCountBoon": {
+   "score": 12,
+   "why": "@shared.supports.OlympianSpellCountBoon.why",
+   "guess": true
+  },
+  "CastLobBoon": {
+   "score": 20,
+   "why": "@shared.supports.CastLobBoon.why",
+   "guess": true
+  },
+  "HiddenMaxHealthBoon": {
+   "score": 20,
+   "why": "@shared.supports.HiddenMaxHealthBoon.why",
+   "guess": true
+  },
+  "FirstHangoverBoon": {
+   "score": 20,
+   "why": "@shared.supports.FirstHangoverBoon.why",
+   "guess": true
+  },
+  "CombatEncounterHealBoon": {
+   "score": 25,
+   "why": "@shared.supports.CombatEncounterHealBoon.why",
+   "guess": true
+  },
+  "PowerDrinkBoon": {
+   "score": 20,
+   "why": "@shared.supports.PowerDrinkBoon.why",
+   "guess": true
+  },
+  "FogDamageBonusBoon": {
+   "score": 20,
+   "why": "@shared.supports.FogDamageBonusBoon.why",
+   "guess": true
+  },
+  "BankBoon": {
+   "score": 12,
+   "why": "@shared.supports.BankBoon.why",
+   "guess": true
+  },
+  "RandomBaseDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.RandomBaseDamageBoon.why",
+   "guess": true
+  },
+  "ApolloExCastBoon": {
+   "score": 20,
+   "why": "@shared.supports.ApolloExCastBoon.why",
+   "guess": true
+  },
+  "AresExCastBoon": {
+   "score": 20,
+   "why": "@shared.supports.AresExCastBoon.why",
+   "guess": true
+  },
+  "PoseidonExCastBoon": {
+   "score": 20,
+   "why": "@shared.supports.PoseidonExCastBoon.why",
+   "guess": true
+  },
+  "HermesSpecialBoon": {
+   "score": 25,
+   "why": "@shared.supports.HermesSpecialBoon.why",
+   "guess": true
+  },
+  "HermesWeaponBoon": {
+   "score": 25,
+   "why": "@shared.supports.HermesWeaponBoon.why",
+   "guess": true
+  },
+  "SpellTimeSlowTrait": {
+   "score": 33,
+   "why": "@shared.supports.SpellTimeSlowTrait.why"
+  },
+  "SpellLeapTrait": {
+   "score": 32,
+   "why": "@shared.supports.SpellLeapTrait.why"
+  },
+  "SpellPolymorphTrait": {
+   "score": 31,
+   "why": "@shared.supports.SpellPolymorphTrait.why"
+  },
+  "SpellMeteorTrait": {
+   "score": 30,
+   "why": "@shared.supports.SpellMeteorTrait.why"
+  },
+  "SpellTransformTrait": {
+   "score": 29,
+   "why": "@shared.supports.SpellTransformTrait.why"
+  },
+  "SpellSummonTrait": {
+   "score": 27,
+   "why": "@shared.supports.SpellSummonTrait.why"
+  },
+  "SpellPotionTrait": {
+   "score": 26,
+   "why": "@shared.supports.SpellPotionTrait.why"
+  },
+  "SpellLaserTrait": {
+   "score": 22,
+   "why": "@shared.supports.SpellLaserTrait.why",
+   "guess": true
+  },
+  "HadesLifestealBoon": {
+   "score": 33,
+   "why": "@shared.supports.HadesLifestealBoon.why"
+  },
+  "HadesDashSweepBoon": {
+   "score": 32,
+   "why": "@shared.supports.HadesDashSweepBoon.why"
+  },
+  "HadesInvisibilityRetaliateBoon": {
+   "score": 31,
+   "why": "@shared.supports.HadesInvisibilityRetaliateBoon.why"
+  },
+  "HadesChronosDebuffBoon": {
+   "score": 30,
+   "why": "@shared.supports.HadesChronosDebuffBoon.why"
+  },
+  "HadesManaUrnBoon": {
+   "score": 28,
+   "why": "@shared.supports.HadesManaUrnBoon.why"
+  },
+  "HadesDeathDefianceDamageBoon": {
+   "score": 26,
+   "why": "@shared.supports.HadesDeathDefianceDamageBoon.why"
+  },
+  "HadesPreDamageBoon": {
+   "score": 25,
+   "why": "@shared.supports.HadesPreDamageBoon.why",
+   "guess": true
+  },
+  "HadesCastProjectileBoon": {
+   "score": 12,
+   "why": "@shared.supports.HadesCastProjectileBoon.why"
+  },
+  "ArmorPenaltyCurse": {
+   "score": 32,
+   "why": "@shared.supports.ArmorPenaltyCurse.why"
+  },
+  "SlowProjectileCurse": {
+   "score": 31,
+   "why": "@shared.supports.SlowProjectileCurse.why"
+  },
+  "SpawnDamageCurse": {
+   "score": 30,
+   "why": "@shared.supports.SpawnDamageCurse.why"
+  },
+  "DeathDefianceRetaliateCurse": {
+   "score": 28,
+   "why": "@shared.supports.DeathDefianceRetaliateCurse.why"
+  },
+  "HealingOnDeathCurse": {
+   "score": 27,
+   "why": "@shared.supports.HealingOnDeathCurse.why"
+  },
+  "ManaOverTimeCurse": {
+   "score": 24,
+   "why": "@shared.supports.ManaOverTimeCurse.why"
+  },
+  "MoneyOnDeathCurse": {
+   "score": 22,
+   "why": "@shared.supports.MoneyOnDeathCurse.why"
+  },
+  "CirceShrinkTrait": {
+   "score": 32,
+   "why": "@shared.supports.CirceShrinkTrait.why"
+  },
+  "CirceEnlargeTrait": {
+   "score": 31,
+   "why": "@shared.supports.CirceEnlargeTrait.why"
+  },
+  "HealAmplifyTrait": {
+   "score": 30,
+   "why": "@shared.supports.HealAmplifyTrait.why"
+  },
+  "ArcanaRarityTrait": {
+   "score": 29,
+   "why": "@shared.supports.ArcanaRarityTrait.why"
+  },
+  "RandomArcanaTrait": {
+   "score": 28,
+   "why": "@shared.supports.RandomArcanaTrait.why"
+  },
+  "ExPolymorphBoon": {
+   "score": 27,
+   "why": "@shared.supports.ExPolymorphBoon.why",
+   "guess": true
+  },
+  "DoubleFamiliarTrait": {
+   "score": 24,
+   "why": "@shared.supports.DoubleFamiliarTrait.why"
+  },
+  "RemoveShrineTrait": {
+   "score": 22,
+   "why": "@shared.supports.RemoveShrineTrait.why"
+  },
+  "CirceSorceryDamageBoon": {
+   "score": 20,
+   "why": "@shared.supports.CirceSorceryDamageBoon.why",
+   "guess": true
+  },
+  "BreakExplosiveArmorBoon": {
+   "score": 31,
+   "why": "@shared.supports.BreakExplosiveArmorBoon.why"
+  },
+  "SupplyDropBoon": {
+   "score": 30,
+   "why": "@shared.supports.SupplyDropBoon.why"
+  },
+  "CastHazardBoon": {
+   "score": 28,
+   "why": "@shared.supports.CastHazardBoon.why"
+  },
+  "OmegaExplodeBoon": {
+   "score": 28,
+   "why": "@shared.supports.OmegaExplodeBoon.why"
+  },
+  "BreakInvincibleArmorBoon": {
+   "score": 27,
+   "why": "@shared.supports.BreakInvincibleArmorBoon.why",
+   "guess": true
+  },
+  "FocusAttackDamageTrait": {
+   "score": 24,
+   "why": "@shared.supports.FocusAttackDamageTrait.why",
+   "guess": true
+  },
+  "FocusSpecialDamageTrait": {
+   "score": 24,
+   "why": "@shared.supports.FocusSpecialDamageTrait.why",
+   "guess": true
+  },
+  "DiminishingHealthAndManaBoon": {
+   "score": 29,
+   "why": "@shared.supports.DiminishingHealthAndManaBoon.why",
+   "guess": true
+  },
+  "EchoDoubleLevelBoon": {
+   "score": 28,
+   "why": "@shared.supports.EchoDoubleLevelBoon.why",
+   "guess": true
+  },
+  "EchoLastRunBoon": {
+   "score": 27,
+   "why": "@shared.supports.EchoLastRunBoon.why",
+   "guess": true
+  },
+  "EchoRepeatKeepsakeBoon": {
+   "score": 26,
+   "why": "@shared.supports.EchoRepeatKeepsakeBoon.why",
+   "guess": true
+  },
+  "DiminishingDodgeBoon": {
+   "score": 25,
+   "why": "@shared.supports.DiminishingDodgeBoon.why",
+   "guess": true
+  },
+  "AgilityCostume": {
+   "score": 31,
+   "why": "@shared.supports.AgilityCostume.why",
+   "guess": true
+  },
+  "VitalityCostume": {
+   "score": 29,
+   "why": "@shared.supports.VitalityCostume.why",
+   "guess": true
+  },
+  "ManaCostume": {
+   "score": 28,
+   "why": "@shared.supports.ManaCostume.why",
+   "guess": true
+  },
+  "EscalatingCostume": {
+   "score": 28,
+   "why": "@shared.supports.EscalatingCostume.why",
+   "guess": true
+  },
+  "HighArmorCostume": {
+   "score": 26,
+   "why": "@shared.supports.HighArmorCostume.why",
+   "guess": true
+  },
+  "CastDamageCostume": {
+   "score": 25,
+   "why": "@shared.supports.CastDamageCostume.why",
+   "guess": true
+  },
+  "SpellCostume": {
+   "score": 23,
+   "why": "@shared.supports.SpellCostume.why",
+   "guess": true
+  },
+  "IncomeCostume": {
+   "score": 20,
+   "why": "@shared.supports.IncomeCostume.why",
+   "guess": true
+  }
+ },
+ "arcana": {
+  "cost": {
+   "ScreenReroll": 4,
+   "DoorReroll": 3,
+   "StartingGold": 5,
+   "BonusHealth": 2,
+   "LastStand": 4,
+   "CastBuff": 2,
+   "StatusVulnerability": 5,
+   "ChanneledCast": 1,
+   "SprintShield": 1,
+   "ChanneledBlock": 3,
+   "LowManaDamageBonus": 2,
+   "MagicCrit": 2,
+   "CastCount": 3,
+   "HealthRegen": 1,
+   "ManaOverTime": 5,
+   "MetaToRunUpgrade": 3,
+   "RarityBoost": 5,
+   "LowHealthBonus": 4
+  },
+  "why": {
+   "ScreenReroll": "@shared.arcana.why.ScreenReroll",
+   "DoorReroll": "@shared.arcana.why.DoorReroll",
+   "StartingGold": "@shared.arcana.why.StartingGold",
+   "BonusHealth": "@shared.arcana.why.BonusHealth",
+   "LastStand": "@shared.arcana.why.LastStand",
+   "CastBuff": "@shared.arcana.why.CastBuff",
+   "StatusVulnerability": "@shared.arcana.why.StatusVulnerability",
+   "ChanneledCast": "@shared.arcana.why.ChanneledCast",
+   "SprintShield": "@shared.arcana.why.SprintShield",
+   "ChanneledBlock": "@shared.arcana.why.ChanneledBlock",
+   "LowManaDamageBonus": "@shared.arcana.why.LowManaDamageBonus",
+   "MagicCrit": "@shared.arcana.why.MagicCrit",
+   "ManaOverTime": "@shared.arcana.why.ManaOverTime",
+   "CastCount": "@shared.arcana.why.CastCount",
+   "HealthRegen": "@shared.arcana.why.HealthRegen"
+  },
+  "order": {
+   "": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "ChanneledCast",
+    "SprintShield",
+    "StatusVulnerability",
+    "ChanneledBlock",
+    "MagicCrit",
+    "LowManaDamageBonus",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "TorchMoros": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "StatusVulnerability",
+    "ChanneledCast",
+    "CastBuff",
+    "SprintShield",
+    "ChanneledBlock",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount",
+    "LowManaDamageBonus"
+   ],
+   "TorchEos": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "ManaOverTime",
+    "StatusVulnerability",
+    "MagicCrit",
+    "ChanneledCast",
+    "SprintShield",
+    "ChanneledBlock",
+    "CastBuff",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "LobMedea": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "LowManaDamageBonus",
+    "SprintShield",
+    "ChanneledBlock",
+    "CastBuff",
+    "StatusVulnerability",
+    "HealthRegen",
+    "ChanneledCast",
+    "MagicCrit",
+    "CastCount"
+   ],
+   "LobPersephone": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "StatusVulnerability",
+    "ChanneledCast",
+    "SprintShield",
+    "CastBuff",
+    "ChanneledBlock",
+    "LowManaDamageBonus",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "StaffCirce": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "StatusVulnerability",
+    "MagicCrit",
+    "ChanneledCast",
+    "SprintShield",
+    "ChanneledBlock",
+    "CastCount",
+    "HealthRegen",
+    "LowManaDamageBonus"
+   ],
+   "Axe": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "LowManaDamageBonus",
+    "ChanneledCast",
+    "SprintShield",
+    "StatusVulnerability",
+    "ChanneledBlock",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "AxeCharon": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "ChanneledCast",
+    "StatusVulnerability",
+    "CastCount",
+    "SprintShield",
+    "ChanneledBlock",
+    "HealthRegen",
+    "LowManaDamageBonus"
+   ],
+   "Lob": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "LowManaDamageBonus",
+    "ChanneledCast",
+    "SprintShield",
+    "StatusVulnerability",
+    "ChanneledBlock",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "DaggerPan": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "ChanneledCast",
+    "StatusVulnerability",
+    "CastCount",
+    "SprintShield",
+    "ChanneledBlock",
+    "HealthRegen",
+    "LowManaDamageBonus"
+   ],
+   "DaggerArtemis": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "ChanneledCast",
+    "StatusVulnerability",
+    "LowManaDamageBonus",
+    "SprintShield",
+    "ChanneledBlock",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "Dagger": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "LowManaDamageBonus",
+    "ChanneledCast",
+    "SprintShield",
+    "StatusVulnerability",
+    "ChanneledBlock",
+    "MagicCrit",
+    "HealthRegen",
+    "CastCount"
+   ],
+   "StaffMomus": [
+    "DoorReroll",
+    "ScreenReroll",
+    "StartingGold",
+    "BonusHealth",
+    "LastStand",
+    "CastBuff",
+    "CastCount",
+    "MagicCrit",
+    "ChanneledCast",
+    "SprintShield",
+    "StatusVulnerability",
+    "ChanneledBlock",
+    "LowManaDamageBonus",
+    "HealthRegen"
+   ]
+  }
+ },
+ "icons": {
+  "AphroditeCastBoon": "GUI\\Screens\\BoonIcons\\Aphrodite_29",
+  "AphroditeManaBoon": "GUI\\Screens\\BoonIcons\\Aphrodite_42",
+  "AphroditeSpecialBoon": "GUI\\Screens\\BoonIcons\\Aphrodite_30",
+  "AphroditeSprintBoon": "GUI\\Screens\\BoonIcons\\Aphrodite_28",
+  "AphroditeWeaponBoon": "GUI\\Screens\\BoonIcons\\Aphrodite_27",
+  "ApolloCastBoon": "GUI\\Screens\\BoonIcons\\Apollo_29",
+  "ApolloManaBoon": "GUI\\Screens\\BoonIcons\\Apollo_35",
+  "ApolloSpecialBoon": "GUI\\Screens\\BoonIcons\\Apollo_30",
+  "ApolloSprintBoon": "GUI\\Screens\\BoonIcons\\Apollo_28",
+  "ApolloWeaponBoon": "GUI\\Screens\\BoonIcons\\Apollo_27",
+  "AresCastBoon": "GUI\\Screens\\BoonIcons\\Ares_29",
+  "AresManaBoon": "GUI\\Screens\\BoonIcons\\Ares_31",
+  "AresSpecialBoon": "GUI\\Screens\\BoonIcons\\Ares_30",
+  "AresSprintBoon": "GUI\\Screens\\BoonIcons\\Ares_28",
+  "AresWeaponBoon": "GUI\\Screens\\BoonIcons\\Ares_27",
+  "AxeAttackRecoveryTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_28",
+  "AxeDashAttackTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_32",
+  "AxeFreeSpinTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_33",
+  "AxeRangedWhirlwindTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_35",
+  "AxeThirdStrikeTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_39",
+  "AxeArmorTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_27",
+  "AxeBlockEmpowerTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_29",
+  "AxeChargedSpecialTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_30",
+  "AxeSecondStageTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_36",
+  "AxeSpinSpeedTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_37",
+  "AxeSturdyTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_38",
+  "AxeMassiveThirdStrikeTrait": "GUI\\Screens\\BoonIcons\\HammerAxe_34",
+  "DaggerBlinkAoETrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_29",
+  "DaggerBackstabTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_28",
+  "DaggerRapidAttackTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_32",
+  "DaggerChargeStageSkipTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_30",
+  "DaggerSpecialFanTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_34",
+  "DaggerSpecialLineTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_36",
+  "DaggerSpecialConsecutiveTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_33",
+  "TorchMoveSpeedTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_32",
+  "TorchSpinAttackTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_37",
+  "TorchOrbitPointTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_33",
+  "TorchLongevityTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_31",
+  "TorchSpecialLineTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_35",
+  "LobSturdySpecialTrait": "GUI\\Screens\\BoonIcons\\HammerLob_12",
+  "LobStraightShotTrait": "GUI\\Screens\\BoonIcons\\HammerLob_11",
+  "LobRushArmorTrait": "GUI\\Screens\\BoonIcons\\HammerLob_08",
+  "LobOneSideTrait": "GUI\\Screens\\BoonIcons\\HammerLob_05",
+  "LobInOutSpecialExTrait": "GUI\\Screens\\BoonIcons\\HammerLob_04",
+  "LobSpecialSpeedTrait": "GUI\\Screens\\BoonIcons\\HammerLob_09",
+  "DaggerAttackFinisherTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_27",
+  "DaggerDashAttackTripleTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_41",
+  "DaggerFinalHitTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_31",
+  "DaggerSpecialJumpTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_35",
+  "DaggerSpecialReturnTrait": "GUI\\Screens\\BoonIcons\\HammerDaggers_37",
+  "DemeterCastBoon": "GUI\\Screens\\BoonIcons\\Demeter_29",
+  "DemeterManaBoon": "GUI\\Screens\\BoonIcons\\Demeter_31",
+  "DemeterSpecialBoon": "GUI\\Screens\\BoonIcons\\Demeter_30",
+  "DemeterSprintBoon": "GUI\\Screens\\BoonIcons\\Demeter_28",
+  "DemeterWeaponBoon": "GUI\\Screens\\BoonIcons\\Demeter_27",
+  "HephaestusCastBoon": "GUI\\Screens\\BoonIcons\\Hephaestus_29",
+  "HephaestusManaBoon": "GUI\\Screens\\BoonIcons\\Hephaestus_31",
+  "HephaestusSpecialBoon": "GUI\\Screens\\BoonIcons\\Hephaestus_30",
+  "HephaestusSprintBoon": "GUI\\Screens\\BoonIcons\\Hephaestus_28",
+  "HephaestusWeaponBoon": "GUI\\Screens\\BoonIcons\\Hephaestus_27",
+  "HeraCastBoon": "GUI\\Screens\\BoonIcons\\Hera_29",
+  "HeraManaBoon": "GUI\\Screens\\BoonIcons\\Hera_32",
+  "HeraSpecialBoon": "GUI\\Screens\\BoonIcons\\Hera_30",
+  "HeraSprintBoon": "GUI\\Screens\\BoonIcons\\Hera_28",
+  "HeraWeaponBoon": "GUI\\Screens\\BoonIcons\\Hera_27",
+  "HestiaCastBoon": "GUI\\Screens\\BoonIcons\\Hestia_29",
+  "HestiaManaBoon": "GUI\\Screens\\BoonIcons\\Hestia_31",
+  "HestiaSpecialBoon": "GUI\\Screens\\BoonIcons\\Hestia_30",
+  "HestiaSprintBoon": "GUI\\Screens\\BoonIcons\\Hestia_28",
+  "HestiaWeaponBoon": "GUI\\Screens\\BoonIcons\\Hestia_27",
+  "LobAmmoMagnetismTrait": "GUI\\Screens\\BoonIcons\\HammerLob_01",
+  "LobAmmoTrait": "GUI\\Screens\\BoonIcons\\HammerLob_02",
+  "LobGrowthTrait": "GUI\\Screens\\BoonIcons\\HammerLob_03",
+  "LobPulseAmmoCollectTrait": "GUI\\Screens\\BoonIcons\\HammerLob_06",
+  "LobPulseAmmoTrait": "GUI\\Screens\\BoonIcons\\HammerLob_07",
+  "LobSpreadShotTrait": "GUI\\Screens\\BoonIcons\\HammerLob_10",
+  "PoseidonCastBoon": "GUI\\Screens\\BoonIcons\\Poseidon_29",
+  "PoseidonManaBoon": "GUI\\Screens\\BoonIcons\\Poseidon_31",
+  "PoseidonSpecialBoon": "GUI\\Screens\\BoonIcons\\Poseidon_30",
+  "PoseidonSprintBoon": "GUI\\Screens\\BoonIcons\\Poseidon_28",
+  "PoseidonWeaponBoon": "GUI\\Screens\\BoonIcons\\Poseidon_27",
+  "StaffAttackRecoveryTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_27",
+  "StaffDashAttackTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_28",
+  "StaffDoubleAttackTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_29",
+  "StaffFastSpecialTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_32",
+  "StaffJumpSpecialTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_33",
+  "StaffOneWayAttackTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_35",
+  "StaffSecondStageTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_37",
+  "StaffTripleShotTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_38",
+  "SuitAttackRangeTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_07",
+  "SuitAttackSizeTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_06",
+  "SuitDashAttackTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_09",
+  "SuitSpecialAutoTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_12",
+  "SuitSpecialConsecutiveHitTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_15",
+  "SuitSpecialJumpTrait": "GUI\\Screens\\BoonIcons\\HammerSuit_10",
+  "TorchAttackSpeedTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_27",
+  "TorchDiscountExAttackTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_28",
+  "TorchEnhancedAttackTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_29",
+  "TorchExSpecialCountTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_30",
+  "TorchSpecialImpactTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_34",
+  "TorchSpecialSpeedTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_36",
+  "TorchSplitAttackTrait": "GUI\\Screens\\BoonIcons\\HammerTorch_38",
+  "ZeusCastBoon": "GUI\\Screens\\BoonIcons\\Zeus_29",
+  "ZeusManaBoon": "GUI\\Screens\\BoonIcons\\Zeus_34",
+  "ZeusSpecialBoon": "GUI\\Screens\\BoonIcons\\Zeus_30",
+  "ZeusSprintBoon": "GUI\\Screens\\BoonIcons\\Zeus_28",
+  "ZeusWeaponBoon": "GUI\\Screens\\BoonIcons\\Zeus_27",
+  "ScreenReroll": "GUI\\Screens\\MetaUpgrade\\CardArt\\card22",
+  "DoorReroll": "GUI\\Screens\\MetaUpgrade\\CardArt\\card21",
+  "StartingGold": "GUI\\Screens\\MetaUpgrade\\CardArt\\card17",
+  "BonusHealth": "GUI\\Screens\\MetaUpgrade\\CardArt\\card07",
+  "LastStand": "GUI\\Screens\\MetaUpgrade\\CardArt\\card10",
+  "CastBuff": "GUI\\Screens\\MetaUpgrade\\CardArt\\card06",
+  "StatusVulnerability": "GUI\\Screens\\MetaUpgrade\\CardArt\\card14",
+  "ChanneledCast": "GUI\\Screens\\MetaUpgrade\\CardArt\\card01",
+  "SprintShield": "GUI\\Screens\\MetaUpgrade\\CardArt\\card11",
+  "ChanneledBlock": "GUI\\Screens\\MetaUpgrade\\CardArt\\card15",
+  "LowManaDamageBonus": "GUI\\Screens\\MetaUpgrade\\CardArt\\card03",
+  "MagicCrit": "GUI\\Screens\\MetaUpgrade\\CardArt\\card04",
+  "CastCount": "GUI\\Screens\\MetaUpgrade\\CardArt\\card12",
+  "HealthRegen": "GUI\\Screens\\MetaUpgrade\\CardArt\\card02",
+  "ManaOverTime": "GUI\\Screens\\MetaUpgrade\\CardArt\\card09",
+  "MetaToRunUpgrade": "GUI\\Screens\\MetaUpgrade\\CardArt\\card18",
+  "RarityBoost": "GUI\\Screens\\MetaUpgrade\\CardArt\\card19",
+  "LowHealthBonus": "GUI\\Screens\\MetaUpgrade\\CardArt\\card23",
+  "ReincarnationKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_29",
+  "BossPreDamageKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_28",
+  "BlockDeathKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_32",
+  "DecayingBoostKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_35",
+  "DamagedDamageBoostKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_36",
+  "DeathVengeanceKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_31",
+  "LowHealthCritKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_44",
+  "TimedBuffKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_43",
+  "ManaOverTimeRefundKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_27",
+  "SpellTalentKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_45",
+  "SkipEncounterKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_55",
+  "TempHammerKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_41",
+  "ForceZeusBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_46",
+  "ForceHeraBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_47",
+  "ForcePoseidonBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_48",
+  "ForceDemeterBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_49",
+  "ForceApolloBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_50",
+  "ForceAphroditeBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_51",
+  "ForceHephaestusBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_52",
+  "ForceHestiaBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_53",
+  "ForceAresBoonKeepsake": "GUI\\Screens\\AwardMenu\\Keepsake_56",
+  "StaffExAoETrait": "GUI\\Screens\\BoonIcons\\HammerStaff_30",
+  "StaffExHealTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_31",
+  "StaffPowershotTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_36",
+  "StaffLongAttackTrait": "GUI\\Screens\\BoonIcons\\HammerStaff_34"
+ },
+ "gods": {
+  "Aphrodite": [
+   "AllCloseBoon",
+   "AphroditeCastBoon",
+   "AphroditeManaBoon",
+   "AphroditeSpecialBoon",
+   "AphroditeSprintBoon",
+   "AphroditeWeaponBoon",
+   "BloodManaBurstBoon",
+   "BurnRefreshBoon",
+   "CharmCrowdBoon",
+   "DoorHealToFullBoon",
+   "ElementalDodgeBoon",
+   "FocusRawDamageBoon",
+   "HealthRewardBonusBoon",
+   "HighHealthOffenseBoon",
+   "ManaBurstBoon",
+   "ManaBurstCountBoon",
+   "MaxHealthDamageBoon",
+   "RandomStatusBoon",
+   "SlamManaBurstBoon",
+   "SprintEchoBoon",
+   "WeakPotencyBoon",
+   "WeakVulnerabilityBoon"
+  ],
+  "Apollo": [
+   "ApolloBlindBoon",
+   "ApolloCastAreaBoon",
+   "ApolloCastBoon",
+   "ApolloExCastBoon",
+   "ApolloManaBoon",
+   "ApolloRetaliateBoon",
+   "ApolloSecondStageCastBoon",
+   "ApolloSpecialBoon",
+   "ApolloSprintBoon",
+   "ApolloWeaponBoon",
+   "BlindChanceBoon",
+   "BlindClearBoon",
+   "CoverRegenerationBoon",
+   "DoubleExManaBoon",
+   "DoubleStrikeChanceBoon",
+   "DoubleSwordBoon",
+   "ElementalRallyBoon",
+   "ManaBurstCountBoon",
+   "PerfectDamageBonusBoon",
+   "PoseidonSplashSprintBoon",
+   "RaiseDeadBoon",
+   "StormSpawnBoon"
+  ],
+  "Ares": [
+   "AresCastBoon",
+   "AresExCastBoon",
+   "AresManaBoon",
+   "AresSpecialBoon",
+   "AresSprintBoon",
+   "AresStatusDoubleDamageBoon",
+   "AresWeaponBoon",
+   "AutoRevengeBoon",
+   "BloodDropRevengeBoon",
+   "BloodManaBurstBoon",
+   "BloodRetentionBoon",
+   "DoubleBloodDropBoon",
+   "DoubleSplashBoon",
+   "DoubleSwordBoon",
+   "ElementalOlympianDamageBoon",
+   "FireballRendBoon",
+   "LowHealthLifestealBoon",
+   "MissingHealthCritBoon",
+   "OmegaDelayedDamageBoon",
+   "RapidSwordBoon",
+   "RendBloodDropBoon",
+   "SelfCastBoon"
+  ],
+  "Demeter": [
+   "BoonGrowthBoon",
+   "BurnConsumeBoon",
+   "CastAttachBoon",
+   "CastNovaBoon",
+   "ClearRootBoon",
+   "DemeterCastBoon",
+   "DemeterManaBoon",
+   "DemeterSpecialBoon",
+   "DemeterSprintBoon",
+   "DemeterWeaponBoon",
+   "ElementalDamageCapBoon",
+   "GoodStuffBoon",
+   "InstantRootKill",
+   "KeepsakeLevelBoon",
+   "MaxHealthDamageBoon",
+   "PlantHealthBoon",
+   "ReserveManaHitShieldBoon",
+   "RootDurationBoon",
+   "RootStrikeBoon",
+   "SelfCastBoon",
+   "SlowExAttackBoon",
+   "StormSpawnBoon"
+  ],
+  "Hephaestus": [
+   "AntiArmorBoon",
+   "ArmorBoon",
+   "BlindClearBoon",
+   "ClearRootBoon",
+   "DoubleMassiveAttackBoon",
+   "ElementalDamageBoon",
+   "EncounterStartDefenseBuffBoon",
+   "HeavyArmorBoon",
+   "HephaestusCastBoon",
+   "HephaestusManaBoon",
+   "HephaestusSpecialBoon",
+   "HephaestusSprintBoon",
+   "HephaestusWeaponBoon",
+   "ManaShieldBoon",
+   "ManaToHealthBoon",
+   "MassiveCastBoon",
+   "MassiveDamageBoon",
+   "MassiveKnockupBoon",
+   "RapidSwordBoon",
+   "ReboundingSparkBoon",
+   "SlamManaBurstBoon",
+   "WeaponUpgradeBoon"
+  ],
+  "Hera": [
+   "AllElementalBoon",
+   "BloodRetentionBoon",
+   "BoonDecayBoon",
+   "CharmCrowdBoon",
+   "CommonGlobalDamageBoon",
+   "DamageSharePotencyBoon",
+   "DamageShareRetaliateBoon",
+   "ElementalRarityUpgradeBoon",
+   "HeraCastBoon",
+   "HeraManaBoon",
+   "HeraSpecialBoon",
+   "HeraSprintBoon",
+   "HeraWeaponBoon",
+   "KeepsakeLevelBoon",
+   "LinkedDeathDamageBoon",
+   "ManaRestoreDamageBoon",
+   "ManaShieldBoon",
+   "MoneyDamageBoon",
+   "OmegaHeraProjectileBoon",
+   "RaiseDeadBoon",
+   "SpawnCastDamageBoon",
+   "SuperSacrificeBoonHera"
+  ],
+  "Hestia": [
+   "AloneDamageBoon",
+   "BurnArmorBoon",
+   "BurnConsumeBoon",
+   "BurnExplodeBoon",
+   "BurnRefreshBoon",
+   "BurnSprintBoon",
+   "BurnStackBoon",
+   "CastProjectileBoon",
+   "CoverRegenerationBoon",
+   "DoubleMassiveAttackBoon",
+   "EchoBurnBoon",
+   "ElementalBaseDamageBoon",
+   "FireballManaSpecialBoon",
+   "FireballRendBoon",
+   "HestiaCastBoon",
+   "HestiaManaBoon",
+   "HestiaSpecialBoon",
+   "HestiaSprintBoon",
+   "HestiaWeaponBoon",
+   "ManaRestoreDamageBoon",
+   "OmegaZeroBurnBoon",
+   "SteamBoon"
+  ],
+  "Poseidon": [
+   "AllCloseBoon",
+   "AmplifyConeBoon",
+   "DoubleRewardBoon",
+   "DoubleSplashBoon",
+   "ElementalHealthBoon",
+   "EncounterStartOffenseBuffBoon",
+   "FocusDamageShaveBoon",
+   "GoodStuffBoon",
+   "LightningVulnerabilityBoon",
+   "MassiveCastBoon",
+   "MoneyDamageBoon",
+   "OmegaPoseidonProjectileBoon",
+   "PoseidonCastBoon",
+   "PoseidonExCastBoon",
+   "PoseidonManaBoon",
+   "PoseidonSpecialBoon",
+   "PoseidonSplashSprintBoon",
+   "PoseidonSprintBoon",
+   "PoseidonStatusBoon",
+   "PoseidonWeaponBoon",
+   "RoomRewardBonusBoon",
+   "SteamBoon"
+  ],
+  "Zeus": [
+   "ApolloSecondStageCastBoon",
+   "AutoRevengeBoon",
+   "BoltRetaliateBoon",
+   "CastAnywhereBoon",
+   "DoubleBoltBoon",
+   "EchoBurnBoon",
+   "EchoExpirationBoon",
+   "ElementalDamageFloorBoon",
+   "FocusLightningBoon",
+   "LightningDebuffGeneratorBoon",
+   "LightningVulnerabilityBoon",
+   "ReboundingSparkBoon",
+   "RootStrikeBoon",
+   "SpawnKillBoon",
+   "SprintEchoBoon",
+   "SuperSacrificeBoonZeus",
+   "ZeusCastBoon",
+   "ZeusManaBoltBoon",
+   "ZeusManaBoon",
+   "ZeusSpecialBoon",
+   "ZeusSprintBoon",
+   "ZeusWeaponBoon"
+  ],
+  "Hermes": [
+   "DodgeChanceBoon",
+   "ElementalUnifiedBoon",
+   "HermesCastDiscountBoon",
+   "HermesSpecialBoon",
+   "HermesWeaponBoon",
+   "LuckyBoon",
+   "MoneyMultiplierBoon",
+   "RestockBoon",
+   "SlowProjectileBoon",
+   "SorcerySpeedBoon",
+   "SprintShieldBoon",
+   "TimeStopLastStandBoon",
+   "TimedKillBuffBoon"
+  ]
+ },
+ "keepsakes": [
+  {
+   "kind": "Survival",
+   "id": "ReincarnationKeepsake",
+   "why": "@shared.keepsakes.ReincarnationKeepsake.why"
+  },
+  {
+   "kind": "Survival",
+   "id": "BossPreDamageKeepsake",
+   "why": "@shared.keepsakes.BossPreDamageKeepsake.why"
+  },
+  {
+   "kind": "Survival",
+   "id": "BlockDeathKeepsake",
+   "why": "@shared.keepsakes.BlockDeathKeepsake.why"
+  },
+  {
+   "kind": "Damage",
+   "id": "DecayingBoostKeepsake",
+   "why": "@shared.keepsakes.DecayingBoostKeepsake.why"
+  },
+  {
+   "kind": "Damage",
+   "id": "DamagedDamageBoostKeepsake",
+   "why": "@shared.keepsakes.DamagedDamageBoostKeepsake.why"
+  },
+  {
+   "kind": "Damage",
+   "id": "DeathVengeanceKeepsake",
+   "why": "@shared.keepsakes.DeathVengeanceKeepsake.why"
+  },
+  {
+   "kind": "Damage",
+   "id": "LowHealthCritKeepsake",
+   "why": "@shared.keepsakes.LowHealthCritKeepsake.why"
+  },
+  {
+   "kind": "Speed",
+   "id": "TimedBuffKeepsake",
+   "why": "@shared.keepsakes.TimedBuffKeepsake.why"
+  },
+  {
+   "kind": "Mana",
+   "id": "ManaOverTimeRefundKeepsake",
+   "why": "@shared.keepsakes.ManaOverTimeRefundKeepsake.why"
+  },
+  {
+   "kind": "Hex",
+   "id": "SpellTalentKeepsake",
+   "why": "@shared.keepsakes.SpellTalentKeepsake.why"
+  },
+  {
+   "kind": "Skip",
+   "id": "SkipEncounterKeepsake",
+   "why": "@shared.keepsakes.SkipEncounterKeepsake.why"
+  },
+  {
+   "kind": "Hammer",
+   "id": "TempHammerKeepsake",
+   "why": "@shared.keepsakes.TempHammerKeepsake.why"
+  }
+ ],
+ "builds": [
+  "Staff",
+  "StaffMomus",
+  "StaffCirce",
+  "Axe",
+  "AxeCharon",
+  "Dagger",
+  "DaggerPan",
+  "DaggerArtemis",
+  "Torch",
+  "TorchMoros",
+  "TorchEos",
+  "Lob",
+  "LobMedea",
+  "LobPersephone",
+  "Suit"
+ ]
+}
