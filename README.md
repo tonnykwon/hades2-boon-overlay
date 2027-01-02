@@ -2,10 +2,12 @@
 
 A free Windows overlay that ranks offers beside the in-game cards and explains how each choice fits your build. Press **F9** to check your build plan.
 
+![Boon choice screen with each Hera boon ranked beside its card](docs/images/boon-ranking.png)
+
 ## Getting started
 
 - Use the Steam version of Hades II on 64-bit Windows 10 or 11 with .NET Framework 4.8.
-- Set the game to English or Korean and install Windows text recognition (OCR) for that language.
+- Set the game to English or Korean and install Windows text recognition (OCR) for that language. Korean OCR can also read English cards.
 - Download [BoonOverlay.exe](https://github.com/tonnykwon/hades2-boon-overlay/releases/latest/download/BoonOverlay.exe) from [GitHub Releases](https://github.com/tonnykwon/hades2-boon-overlay/releases) and run it before or after starting the game. You don't need a mod manager, Python, or the .NET SDK.
 - If you downloaded the source code, [build the EXE](#build-from-source) first.
 
@@ -15,7 +17,7 @@ A free Windows overlay that ranks offers beside the in-game cards and explains h
 | F9 | Open or close the build plan |
 | Right-click the tray icon | Change language, open the log, manage startup, or quit |
 
-If the overlay misses card names, choose the game's language from the tray menu. Automatic detection uses the game profile first, then the Windows display language.
+If the overlay misses card names, choose the game's language from the tray menu. Automatic detection uses the game's language setting first, then the Windows display language. The overlay restarts itself when you change the game's language.
 
 ## Reading recommendations
 
@@ -27,6 +29,16 @@ Rankings use [build guides](docs/guide-sources.md), your latest save, and the of
 - **Ties** can be resolved by a difference of at least 1 DPS when both regular Attack or Special changes are known.
 
 Estimates omit critical hits, backstabs, speed bonuses, and interactions with other boons. Some moves have irregular hit timing, including skulls, orbiting flames, and rockets. A missing estimate does not mean zero damage.
+
+## Build plan and keepsakes
+
+Press **F9** to see the recommended Arcana cards, boons, hammers, and keepsakes for your weapon.
+
+![Build plan for the Black Coat shown at the Crossroads](docs/images/build-plan.png)
+
+After you defeat a Guardian, the overlay suggests your next keepsake. The advice stays until you close the keepsake screen or enter the next room.
+
+![Three keepsake suggestions shown beside the keepsake rack](docs/images/next-keepsake.png)
 
 ## Local data
 

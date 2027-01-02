@@ -44,6 +44,8 @@ namespace BoonOverlay
         /// <summary>Let the game's own tooltip show through the card advice.</summary>
         public void Fade(bool on) { double to = on ? .08 : 1; if (canvas.Opacity != to) canvas.Opacity = to; }
 
+        // Three tiles must fit beside the wider English row labels.
+        static int TextTile => L.Code == L.English ? 103 : 110;
         public const int PlanLeft = 1055;
         public bool PlanOpen => plan.Children.Count > 0;
         public void ClosePlan() => plan.Children.Clear();
@@ -100,7 +102,7 @@ namespace BoonOverlay
                 var icons = new WrapPanel();
                 foreach (var id in v.Hammers)
                 {
-                    var tile = (StackPanel)Tile(id, (v.Owned.Contains(id) ? "✓ " : "") + v.Name(id), 42, 110, 13, v.Owned.Contains(id) ? green : soft);
+                    var tile = (StackPanel)Tile(id, (v.Owned.Contains(id) ? "✓ " : "") + v.Name(id), 42, TextTile, 13, v.Owned.Contains(id) ? green : soft);
                     var what = Text(v.HammerWhy[id], 12, dim, false); what.TextAlignment = TextAlignment.Center;
                     tile.VerticalAlignment = VerticalAlignment.Top; tile.Children.Add(what); icons.Children.Add(tile);
                 }
@@ -113,7 +115,7 @@ namespace BoonOverlay
                 var icons = new WrapPanel();
                 foreach (var k in v.Keepsakes)
                 {
-                    var tile = (StackPanel)Tile(k.id, (v.Held == k.id ? "✓ " : "") + v.Name(k.id), 42, 110, 13, v.Held == k.id ? green : soft);
+                    var tile = (StackPanel)Tile(k.id, (v.Held == k.id ? "✓ " : "") + v.Name(k.id), 42, TextTile, 13, v.Held == k.id ? green : soft);
                     var what = Text((k.kind == "God" ? "" : L.Get("kind." + k.kind) + ": ") + k.why, 12, dim, false); what.TextAlignment = TextAlignment.Center;
                     tile.VerticalAlignment = VerticalAlignment.Top; tile.Children.Add(what); icons.Children.Add(tile);
                 }
@@ -152,7 +154,7 @@ namespace BoonOverlay
         // Place the label below the icon. Show just the label if the asset is missing.
         static UIElement Tile(string id, string name, double height, double width, double font, Color color, bool frame = false)
         {
-            var s = new StackPanel { Width = width, Margin = new Thickness(0, 0, 0, frame ? 6 : 0), VerticalAlignment = VerticalAlignment.Bottom };
+            var s = new StackPanel { Width = width, Margin = new Thickness(0, 0, 0, frame ? 6 : 0), VerticalAlignment = frame ? VerticalAlignment.Top : VerticalAlignment.Bottom };
             var art = Art.Get(id);
             if (art != null)
             {
@@ -167,6 +169,7 @@ namespace BoonOverlay
         }
 
         /// <summary>Briefly show a status message in the upper-right corner.</summary>
+        internal bool NoticeOpen => notice.Children.Count > 0;
         public void ClearNotice() { hide.Stop(); notice.Children.Clear(); }
         public void Notice(string title, string body, int seconds)
         {

@@ -12,6 +12,8 @@ namespace BoonOverlay
         const string RunKey = @"Software\Microsoft\Windows\CurrentVersion\Run";
         readonly Forms.NotifyIcon icon;
         readonly IntPtr handle;
+        readonly System.Windows.Threading.DispatcherTimer language =
+            new System.Windows.Threading.DispatcherTimer { Interval = TimeSpan.FromSeconds(2) };
         internal bool Restart { get; private set; }
 
         internal Tray(System.Windows.Application app, OverlayWindow window, OverlayController controller, Action<string> log)
@@ -19,6 +21,9 @@ namespace BoonOverlay
             icon = new Forms.NotifyIcon { Icon = MakeIcon(), Visible = true, Text = L.Get("app.tooltip") };
             var toggle = new Forms.ToolStripMenuItem(L.Get("app.show")) { Checked = true };
             var startup = new Forms.ToolStripMenuItem(L.Get("app.startup")) { Checked = StartsWithWindows() };
+            void Relaunch() { language.Stop(); Restart = true; app.Shutdown(); }
+            language.Tick += (s, e) => { if (L.Changed()) Relaunch(); };
+            language.Start();
             void Toggle() => toggle.Checked = controller.ToggleAdvice();
             toggle.Click += (s, e) => Toggle();
             startup.Click += (s, e) => { startup.Checked = !startup.Checked; SetStartup(startup.Checked); };
@@ -34,8 +39,7 @@ namespace BoonOverlay
                 {
                     try { L.SavePreference(option); }
                     catch (Exception ex) { Forms.MessageBox.Show(ex.Message); return; }
-                    Restart = true;
-                    app.Shutdown();
+                    Relaunch();
                 };
                 languages.DropDownItems.Add(item);
             }
@@ -65,6 +69,7 @@ namespace BoonOverlay
 
         public void Dispose()
         {
+            language.Stop();
             Native.UnregisterHotKey(handle, 1);
             Native.UnregisterHotKey(handle, 2);
             icon.Visible = false;

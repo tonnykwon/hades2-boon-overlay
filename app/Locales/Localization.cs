@@ -59,7 +59,10 @@ namespace BoonOverlay
         {
             if (Directory.Exists(directory))
             {
-                foreach (var file in new DirectoryInfo(directory).GetFiles("Profile*.sjson").OrderByDescending(f => f.LastWriteTimeUtc))
+                // The game keeps its language in GlobalSettingsWin.sjson. Profiles are only a fallback.
+                var folder = new DirectoryInfo(directory);
+                foreach (var file in new[] { "GlobalSettings*.sjson", "Profile*.sjson" }
+                    .SelectMany(p => folder.GetFiles(p).OrderByDescending(f => f.LastWriteTimeUtc)))
                 {
                     var match = Regex.Match(File.ReadAllText(file.FullName),
                         @"(?im)^\s*""?Language""?\s*[:=]\s*""?(ko|en)(?:[-_][a-z]+)?(?=["",\s}]|$)");
@@ -82,6 +85,16 @@ namespace BoonOverlay
             catch (IOException) { }
             catch (UnauthorizedAccessException) { }
             Use(chosen);
+        }
+
+        /// <summary>Whether the game language changed after the overlay started in automatic mode.</summary>
+        internal static bool Changed()
+        {
+            if (Preference != "auto") return false;
+            try { return Detect(SaveReader.DefaultFolder, Code) != Code; }
+            // The game may be writing the file. Check again on the next tick.
+            catch (IOException) { return false; }
+            catch (UnauthorizedAccessException) { return false; }
         }
 
         internal static void SavePreference(string option)

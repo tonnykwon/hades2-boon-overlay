@@ -357,6 +357,22 @@ namespace BoonOverlay
             controller.OpenPlan(Plan("DaggerBackstabAspect"), true);
             controller.UpdatePlan(area, Plan("LobCloseAttackAspect"), true);
             Is(controller.Pinned, "F9로 연 계획은 무기를 바꿔도 닫히지 않음");
+            var after = Advisor.BuildPlan(rules, new RunState { Aspect = "BaseSuitAspect", Room = "F_PostBoss01",
+                Keepsakes = new HashSet<string>(names.Keepsakes.Select(k => k.Key)) }, names, null, DateTime.Now, true);
+            overlay.ClearNotice();
+            controller.ShowExit(area, after);
+            Is(after.Swap && after.Keepsakes.Count > 0 && !overlay.NoticeOpen, "F9 창이 열려 있으면 장신구 추천이 기다림");
+            overlay.ClosePlan();
+            controller.ShowExit(area, after);
+            Is(overlay.NoticeOpen, "F9 창을 닫으면 장신구 추천이 나옴");
+            controller.ShowExit(area, Plan("BaseSuitAspect"));
+            Is(!overlay.NoticeOpen, "방을 나가면 장신구 추천이 사라짐");
+            controller.ShowExit(area, after);
+            controller.UpdateKeepsake(area, after, true);
+            Is(overlay.NoticeOpen, "장신구 고르는 화면에서 추천 유지");
+            controller.UpdateKeepsake(area, after, false);
+            controller.ShowExit(area, after);
+            Is(!overlay.NoticeOpen, "장신구 화면을 닫으면 추천이 사라지고 다시 뜨지 않음");
         }
 
         static void Draw(string file, string[] ids)

@@ -29,6 +29,8 @@ namespace BoonOverlay
             OcrEngine.TryCreateFromLanguage(new Language(L.Code == L.English ? "en-US" : "ko"))
             ?? OcrEngine.AvailableRecognizerLanguages.Where(lang => lang.LanguageTag.Split('-')[0] == L.Code)
                 .Select(OcrEngine.TryCreateFromLanguage).FirstOrDefault(engine => engine != null)
+            // The Korean recognizer also reads Latin letters, so English works without another language pack.
+            ?? (L.Code == L.English ? OcrEngine.TryCreateFromLanguage(new Language("ko")) : null)
             ?? throw new InvalidOperationException(L.Get("ocr.missing")));
         /// <summary>Peak brightness in the last capture, from 0 to 255.</summary>
         public int Brightness { get; private set; }

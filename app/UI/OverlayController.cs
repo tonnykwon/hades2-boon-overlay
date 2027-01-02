@@ -15,7 +15,7 @@ namespace BoonOverlay
         Rectangle cardWindow;
         System.Drawing.Point cursor;
         bool hexCards, mouse;
-        bool visible = true, greeted, wasRun, busy;
+        bool visible = true, greeted, wasRun, busy, swapShown;
         int misses;
         string shown = "", kit = "", planned = "", footer = "";
         DateTime doorSave, planSave, planUntil;
@@ -67,6 +67,7 @@ namespace BoonOverlay
             if (!front)
             {
                 ClearKeepsake();
+                HideSwap();
                 // Losing focus for a moment must not close a panel the player opened. Hide it until the game is back.
                 if (Pinned && visible && game != IntPtr.Zero) overlay.HidePlan(true);
                 else ClosePlan("focus");
@@ -88,8 +89,10 @@ namespace BoonOverlay
             var (frame, plan, choosing) = await Task.Run(() => watcher.ReadScreen(area));
             if (!visible) return;
             UpdateKeepsake(area, plan, choosing);
-            UpdatePlan(area, plan, frame == null && !choosing);
-            if (frame == null) ShowExit(area, plan);
+            // After a Guardian the next keepsake matters more than the automatic build plan.
+            UpdatePlan(area, plan, frame == null && !choosing && !SwapsKeepsake(plan));
+            if (frame != null) HideSwap();
+            else if (!choosing) ShowExit(area, plan);
             ShowAdvice(frame);
         }
 
@@ -122,6 +125,7 @@ namespace BoonOverlay
         internal bool ToggleAdvice()
         {
             visible = !visible;
+            HideSwap();
             ClearAdvice();
             ClosePlan("F8");
             var game = Watcher.GameWindow();
@@ -145,6 +149,7 @@ namespace BoonOverlay
             overlay.Place(Native.ClientArea(game));
             if (plan == null) { overlay.Notice(L.Get("app.plan"), L.Get("app.unknown"), 3); return; }
             shown = "";
+            overlay.ClearNotice();
             OpenPlan(plan, true);
         }
 
@@ -197,15 +202,19 @@ namespace BoonOverlay
             overlay.ClearNotice();
         }
 
-        void UpdateKeepsake(Rectangle area, PlanView plan, bool choosing)
+        internal void UpdateKeepsake(Rectangle area, PlanView plan, bool choosing)
         {
+            if (choosing && plan != null)
+            {
+                doorSave = plan.SavedAt;
+                HideSwap();
+            }
             if (!choosing || plan == null || plan.Keepsakes.Count == 0 || Pinned)
             {
                 ClearKeepsake();
                 return;
             }
             ClosePlan("keepsake");
-            doorSave = plan.SavedAt;
             var text = Keepsakes(plan) + (plan.Held == "" ? "" : L.Format("plan.held", plan.Name(plan.Held)));
             if (kit == text) return;
             kit = text;
@@ -213,16 +222,36 @@ namespace BoonOverlay
             overlay.Notice(L.Get(plan.InRun ? "plan.next" : "plan.start"), text, 3600);
         }
 
-        void ShowExit(Rectangle area, PlanView plan)
+        static bool SwapsKeepsake(PlanView plan) => plan != null && plan.Swap && plan.Keepsakes.Count > 0;
+
+        void HideSwap()
         {
-            if (plan == null || plan.SavedAt == doorSave) return;
-            bool swap = plan.Swap && plan.Keepsakes.Count > 0;
-            if (!swap && !plan.DoorsOpen) return;
+            if (!swapShown) return;
+            swapShown = false;
+            overlay.ClearNotice();
+        }
+
+        internal void ShowExit(Rectangle area, PlanView plan)
+        {
+            // Keep the keepsake advice until the player closes the keepsake screen or leaves the room.
+            // The game saves on entering the next room, not when the keepsake changes.
+            if (SwapsKeepsake(plan))
+            {
+                if (plan.SavedAt == doorSave || overlay.PlanOpen) HideSwap();
+                else if (!swapShown)
+                {
+                    swapShown = true;
+                    overlay.Place(area);
+                    overlay.Notice(L.Get("plan.next"), Keepsakes(plan), 3600);
+                }
+                return;
+            }
+            HideSwap();
+            // An open panel only delays this notice. Show it once the panel closes.
+            if (plan == null || plan.SavedAt == doorSave || !plan.DoorsOpen || overlay.PlanOpen) return;
             doorSave = plan.SavedAt;
-            if (overlay.PlanOpen) return;
             overlay.Place(area);
-            if (swap) overlay.Notice(L.Get("plan.next"), Keepsakes(plan), 25);
-            else overlay.Notice(L.Get("door.next"), string.Join("\n", plan.Doors.Select(t =>
+            overlay.Notice(L.Get("door.next"), string.Join("\n", plan.Doors.Select(t =>
                 (t.Key == L.Get("plan.door") ? "" : t.Key + " ") + t.Value)), 10);
         }
     }

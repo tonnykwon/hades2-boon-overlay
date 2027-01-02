@@ -51,6 +51,10 @@ namespace BoonOverlay
                 Directory.CreateDirectory(dir);
                 File.WriteAllText(Path.Combine(temp, "Profile1.sjson"), $"Language = \"{code}\"");
                 check(L.Detect(temp, english ? "ko" : "en") == code, "프로필 언어 " + code);
+                var settings = Path.Combine(temp, "GlobalSettingsWin.sjson");
+                File.WriteAllText(settings, $"{{\n  X = 1920\n  Language = \"{(english ? "ko" : "en")}\"\n}}");
+                check(L.Detect(temp, code) != code, "게임 설정 언어가 프로필보다 우선 " + code);
+                File.Delete(settings);
                 string title = english ? "Test Strike" : "시험 일격";
                 string trinket = english ? "Test Pin" : "시험 핀";
                 File.WriteAllText(Path.Combine(dir, $"TraitText.{code}.sjson"),
@@ -67,7 +71,7 @@ namespace BoonOverlay
                 check(names.Keepsakes.Count() == 1, "같은 장신구 표시명은 하나만 사용");
                 check(names.Title("TestBoon") == title && names.Keepsake(trinket) == "TestKeepsake"
                     && names.Match(english ? "TEST STRIKE Lv. 2" : "시험 일격 2레벨", out _) == "TestBoon", "설치본 이름 " + code);
-                if (testOcr && OcrEngine.AvailableRecognizerLanguages.Any(l => l.LanguageTag.Split('-')[0] == code))
+                if (testOcr && OcrEngine.AvailableRecognizerLanguages.Any(l => l.LanguageTag.Split('-')[0] == code || l.LanguageTag.Split('-')[0] == L.Korean))
                 {
                     using (var family = new FontFamily("Malgun Gothic"))
                     using (var card = Check.Card(new Size(1920, 1080), family, new[] { title, "", "" }, Color.White, 5))
